@@ -72,7 +72,7 @@ The tools behind it:
 
 </div>
 
-- **Can an AI-drafted review be signed? Language model errors in concrete design review**: sole author, manuscript under review at ISEC-2027 (Pomona, California).
+- **Can an AI-drafted review be signed? Language model errors in concrete design review**: sole author, abstract under review at ISEC-2027 (Pomona, California).
 - **Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap**: sole author, abstract under review at EG-ICE 2027 (Lund, Sweden).
 - **Damage detection in bridges** (MSc research, Kharazmi University): damage modelled in Abaqus as local stiffness loss, and how it shifts natural frequencies and mode shapes.
 - **[Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability)**: FORM in Python, checked against importance sampling and Monte Carlo.
