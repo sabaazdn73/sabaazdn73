@@ -4,7 +4,7 @@ Structural engineer (MSc) · AI evaluation for structural engineering
 
 Lisbon, Portugal · [sabaazad93@gmail.com](mailto:sabaazad93@gmail.com)
 
-[linkedin.com/in/saba-azadegan-2974b622a](https://www.linkedin.com/in/saba-azadegan-2974b622a/) · [github.com/sabaazdn73](https://github.com/sabaazdn73) · [tnega.app](https://www.tnega.app) · [medium.com/@sabaazadegan](https://medium.com/@sabaazadegan)
+[linkedin.com/in/saba-azadegan-2974b622a](https://www.linkedin.com/in/saba-azadegan-2974b622a/) · [github.com/sabaazdn73](https://github.com/sabaazdn73) · [tnega.app](https://www.tnega.app) · [medium.com/@sabaazadegan](https://medium.com/@sabaazadegan) · [youtube.com/@sabaazadegan](https://www.youtube.com/@sabaazadegan)
 
 **Visual CV with all my projects: [claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt](https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt)**
 
@@ -74,14 +74,14 @@ An evaluator has to know structural fundamentals to judge a model’s reasoning.
 ## Papers
 
 ### Can an AI-drafted review be signed? Language model errors in concrete design review
-*Sole author · manuscript under review, ISEC-2027 (Pomona, California) · submitted Nov 2026*
+*Sole author · abstract under review, ISEC-2027 (Pomona, California) · submitted Nov 2026*
 
-A design review is only useful if an engineer can sign it. On six review tasks on fictional reinforced concrete projects (a submittal, a request for information or a delegated design), the paper classifies model errors by what they would mean in a signed review (life safety, durability or cost) and gives a checklist for the engineer of record. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.
+A design review is only useful if an engineer can sign it. On six review tasks on fictional reinforced concrete projects (a submittal, a request for information or a delegated design), the study classifies model errors by what they would mean in a signed review (life safety, durability or cost) and gives a checklist for the engineer of record. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.
 
 ### Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap
 *Sole author · abstract under review, EG-ICE 2027 (Lund, Sweden) · submitted Nov 2026*
 
-The same tasks, seen from the evaluation method. The failures came from choosing the wrong governing rule or code edition, not from arithmetic; the paper argues that the engineer’s part is to supply what lies outside the model, such as the real state of the project.
+The same tasks, seen from the evaluation method. The failures came from choosing the wrong governing rule or code edition, not from arithmetic; the study argues that the engineer’s part is to supply what lies outside the model, such as the real state of the project.
 
 ### Financial Damage Detection Index
 *Sole author · Oct 2025 to Jan 2026 · DCC-GARCH*
