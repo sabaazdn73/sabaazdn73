@@ -4,7 +4,7 @@
 
 **Independent researcher and developer.** I test how AI models handle structural engineering review,<br/>and I build open-source tools to measure where they go wrong.
 
-**[Expert Eval Harness](https://github.com/sabaazdn73/expert-eval-harness)** · **[Structural BIM course](https://github.com/sabaazdn73/open-structural-bim-course)** · **[Papers](#research)** · **[YouTube](https://www.youtube.com/@sabaazadegan)**
+**[Expert Eval Harness](https://github.com/sabaazdn73/expert-eval-harness)** · **[Team review](#team-review)** · **[Papers](#research)** · **[YouTube](https://www.youtube.com/@sabaazadegan)**
 
 ✦ [About](#about) · [AI evaluation](#ai-evaluation) · [Team review](#team-review) · [Research](#research) · [Other work](#other-work) · [Photography](#photography) · [Toolkit](#toolkit) · [Courses](#courses) · [Contact](#contact) ✦
 
