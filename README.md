@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/hero-v2.svg" alt="Saba Azadegan, structural engineer, with Fendi the cat" width="100%"/>
+<img src="assets/hero-v2.svg" alt="Saba Azadegan, independent researcher and developer in AI evaluation, with Fendi the cat" width="100%"/>
+
+**Independent researcher and developer.** I test how AI models handle structural engineering review,<br/>and I build open-source tools to measure where they go wrong.
+
+**[Expert Eval Harness](https://github.com/sabaazdn73/expert-eval-harness)** · **[Structural BIM course](https://github.com/sabaazdn73/open-structural-bim-course)** · **[Papers](#research)** · **[YouTube](https://www.youtube.com/@sabaazadegan)**
 
 ✦ [About](#about) · [AI evaluation](#ai-evaluation) · [Team review](#team-review) · [Research](#research) · [Other work](#other-work) · [Photography](#photography) · [Toolkit](#toolkit) · [Courses](#courses) · [Contact](#contact) ✦
 
@@ -13,7 +17,7 @@
 
 <p align="center"><img src="assets/saba.svg" alt="Saba" width="150"/></p>
 
-I'm a structural engineer (MSc, Kharazmi University) with an MSc in Business from Católica Lisbon. Since August 2026, as a freelancer in Portugal, I test AI models on structural engineering tasks: I write expert review tasks from realistic project documents and measure where the models get the code checks wrong. In 2018 I worked on site on a reinforced concrete building: the quantity takeoff, the cost estimate and supervision of foundation and rebar work. My CV is in [cv/](cv/).
+I'm an independent researcher and developer based in Lisbon, with an MSc in Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). Since August 2026 I test AI models on structural engineering tasks: I write expert review tasks from realistic project documents and measure where the models get the code checks wrong. In 2018 I worked on site on a reinforced concrete building: the quantity takeoff, the cost estimate and supervision of foundation and rebar work. My CV is in [cv/](cv/).
 
 <div align="center">
 
@@ -72,6 +76,7 @@ The tools behind it:
 
 </div>
 
+- **Right arithmetic, wrong rule: what AI evaluations miss in structural engineering review**: sole author, short paper under review at TAIS 2027 (New Jersey, USA).
 - **Can an AI-drafted review be signed? Language model errors in concrete design review**: sole author, abstract under review at ISEC-2027 (Pomona, California).
 - **Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap**: sole author, abstract under review at EG-ICE 2027 (Lund, Sweden).
 - **Damage detection in bridges** (MSc research, Kharazmi University): damage modelled in Abaqus as local stiffness loss, and how it shifts natural frequencies and mode shapes.
