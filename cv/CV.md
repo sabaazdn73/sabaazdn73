@@ -6,13 +6,13 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 [linkedin.com/in/saba-azadegan-2974b622a](https://www.linkedin.com/in/saba-azadegan-2974b622a/) · [github.com/sabaazdn73](https://github.com/sabaazdn73) · [tnega.app](https://www.tnega.app/) · [medium.com/@sabaazadegan](https://medium.com/@sabaazadegan) · [youtube.com/@sabaazadegan](https://www.youtube.com/@sabaazadegan)
 
-**Visual CV with all my projects: [claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt](https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt)**
+**Visual CV: [claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt](https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt)**
 
 ## Summary
 
-- Independent researcher and developer with an MSc in Structural Engineering and an MSc in Business from Católica Lisbon. My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are 18 months of graduate research on damage detection in bridges and site work on a reinforced concrete building. I build most of my tools with Claude Code.
+- Independent researcher and developer with an MSc in Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are 18 months of graduate research on damage detection in bridges and site work on a reinforced concrete building.
 - **Results:** on six of my review tasks in the micro1 Eval Hackathon (Nov 2026), four current models passed 0 of 42 trials, and 13 of 42 with the cited standards available to look up. On the review tasks I designed for DataAnnotation, 58 of 60 final model runs failed.
-- **Next:** I want to help build AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
+- **Next:** AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
 
 ## AI evaluation: experience
 
@@ -45,7 +45,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 **Structural review on Liquid AI’s small models** *· Dec 2026 · example in the harness · Python notebook, llama-server*
 
 - Small models that run on a laptop are starting to be used for engineering questions. A notebook scores any OpenAI-compatible model on 24 structural review tasks, item by item against the key.
-- In a first pilot on six tasks, LFM2.5-24B-A2B earned 10 of 16 items and LFM3-1.7B 4 of 16: both stated a live load reduction rule that is not in ASCE 7-22, and one gave the right uplift at a support for the wrong reason, which only reading the answer shows. Proposed as a community example for Liquid AI’s cookbook (pull request open).
+- In a pilot on six tasks, LFM2.5-24B-A2B earned 10 of 16 items and LFM3-1.7B 4 of 16: both stated a live load reduction rule that is not in ASCE 7-22, and one gave the right uplift at a support for the wrong reason, which only reading the answer shows.
 
 **Task pipeline and method** *· 2026 · [tnega.app/eval](https://www.tnega.app/eval/) · [video walkthrough](https://www.youtube.com/watch?v=IWcEG7c-mQU) · JavaScript*
 
@@ -57,7 +57,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Review notebook** *· 2026 · [tnega.app/notebook](https://www.tnega.app/notebook/) · Python*
 
-- An evaluator has to know structural fundamentals to judge a model’s reasoning. Each section gives the idea, a worked example, a practice problem and a trap to test on AI models, with every number computed in a script; three modules so far: 82 sections, 85 figures, 24 harness tasks.
+- An evaluator has to know structural fundamentals to judge a model’s reasoning. Each section gives the idea, a worked example, a practice problem and a trap to test on AI models, with every number computed in a script; three modules: 82 sections, 85 figures, 24 harness tasks.
 
 ## Papers
 
@@ -71,11 +71,16 @@ A design review is only useful if an engineer can sign it. On six review tasks o
 
 **Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap** *· Sole author · abstract under review, EG-ICE 2027 (Lund, Sweden) · submitted Nov 2026*
 
-The same tasks, seen from the evaluation method: the failures came from choosing the wrong governing rule or code edition, not from arithmetic.
+The same tasks, seen from the evaluation method: the failures came from the governing rule or code edition, not from arithmetic.
 
-**Financial Damage Detection Index** *· Sole author · Oct 2025 to Jan 2026 · DCC-GARCH*
+**Financial Damage Detection Index (FDDI): A DCC-GARCH Framework for Financial Fragility Detection** *· Sole author · accepted, IFABS 2026 London Conference, Research Paper track · [on GitHub](https://github.com/sabaazdn73/financial-damage-detection-index)*
 
-I applied the stiffness-based damage detection of structural health monitoring to company finances. Accepted at the IFABS 2026 London Conference (review score 7.4/10); withdrawn before the conference.
+I translated damage detection in civil engineering structures into the language of finance, as an index of a firm's financial fragility (review score 7.4/10).
+
+## Open source
+
+- **fib structuralcodes:** a usage example for the limit axial load at a given eccentricity, merged (Dec 2026), and review comments on the ACI 318 pull requests. **pyOMA2** (operational modal analysis): two fixes with tests and the documentation of the mode selection (open).
+- **OpenEnv:** a structural review environment; **Liquid AI cookbook:** an evaluation example (both open). My expert-eval-harness is listed in awesome-ai-agents.
 
 ## Engineering experience
 
@@ -91,20 +96,13 @@ I applied the stiffness-based damage detection of structural health monitoring t
 
 - I did the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, so the project had reliable quantities and costs; I supervised foundation and rebar work, and supported the project manager with planning.
 
-## Other work: mini dApps and mini apps
-
-- **Tnega Finance** ([tnega.app/finance](https://www.tnega.app/finance)): the real cost of buying a tokenised stock, per issuer and chain.
-- **Cross-Border (F2F)** ([f2f-uzh.vercel.app](https://f2f-uzh.vercel.app/)): cross-border transfers recorded on Hedera; a summer school team project I led.
-- **TrustCycle** ([trustcycle.tech](https://trustcycle.tech/)): recommendation letters that can be verified on IOTA.
-- **Hava** ([tnega.app/hava](https://www.tnega.app/hava/)): drawing in the air with your hands, in the browser.
-
 ## Education
 
 ### MSc in Business
 
 *Católica Lisbon School of Business and Economics, Portugal · 2023 to 2026 · Final average 14/20 · Taught in English*
 
-- Thesis (17/20), “Digital Identity + Verification Graph”: impact claims are verified once by a panel of stakeholders and can then be checked by any investor; tested in a 5,000-round simulation in Python, with a prototype live on Sui testnet ([divg.vercel.app](https://divg.vercel.app/)).
+- Thesis (17/20): “Digital Identity + Verification Graph”.
 
 ### MSc in Civil Engineering, Structural Engineering
 
@@ -120,18 +118,19 @@ I applied the stiffness-based damage detection of structural health monitoring t
 
 ### Deep Dive into Blockchain, International Summer School
 
-*University of Zurich, Switzerland · One month, online · Industry Scholarship (full fee waiver, CHF 1,000)*
+*University of Zurich, Switzerland · 2026 · One month, online · Industry Scholarship (full fee waiver, CHF 1,000)*
+
+- Blockchain fundamentals, how the technology is used and its use cases, and programming for it. I led my team’s project, Cross-Border (F2F) ([f2f-uzh.vercel.app](https://f2f-uzh.vercel.app/)), fiat-to-fiat transfers across borders settled on Hedera, which we later presented at ETHGlobal Lisbon 2026.
 
 ## Awards and programmes
 
-- Partner prize (1,000 USDC), ETHGlobal Lisbon 2026, for Cross-Border (F2F).
+- Partner prize (USD 1,000), ETHGlobal Lisbon 2026, for Cross-Border (F2F).
 - IFABS Grant for Young Researchers (GBP 450 fee waiver), IFABS 2026 London Conference.
-- Google for Startups Immersion EMEA, powered by Antler (accepted, Oct 2026); Solana Fall School (Oct 2026).
-- Google Cloud Professional Agentic Architect, Special Edition cohort (in progress since Nov 2026).
-- Anthropic Claude Academy: Introduction to Evals and AI Fluency (in progress); Mercor: Introduction to Agents.
+- Google Cloud Professional Agentic Architect, Special Edition cohort (enrolled since Nov 2026); Anthropic Claude Academy: Introduction to Evals and AI Fluency (enrolled); Mercor: Introduction to Agents.
 
 ## Skills
 
-- **AI and programming:** Claude Code, Claude and Gemini APIs, tool calling and MCP servers; LLM evaluation (task and rubric design, LLM judges, pass@k); Python (NumPy, pandas, scikit-learn) at a basic level, building mostly with AI coding tools; SQL (learning); Git and GitHub Actions.
-- **Engineering:** ETABS, SAFE and Abaqus (about a year of modelling and analysis), AutoCAD; ACI 318 and ASCE 7; Eurocodes (self-study).
-- **Languages:** English (professional), Persian (native), Portuguese (basic). **Photography:** since 2017, mainly architectural ([portfolio](https://www.tnega.app/photography/)).
+- **AI evaluation:** task and rubric design, LLM judges, pass@k and pass^k; Claude and Gemini APIs, tool calling and MCP servers.
+- **Programming:** Python (NumPy, pandas, scikit-learn), Git and GitHub Actions. The ideas and flowcharts are my own; I use AI to help with the coding, for example with debugging.
+- **Engineering:** ETABS, SAFE and Abaqus (about a year of modelling and analysis), AutoCAD; ACI 318, ASCE 7 and Eurocodes (self-study).
+- **Languages:** English (professional), Persian (native). **Photography:** since 2017, mainly architectural ([portfolio](https://www.tnega.app/photography/)).
