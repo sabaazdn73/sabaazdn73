@@ -85,7 +85,7 @@ The biggest jump came from access to the text of the standards. The team did not
 
 ### Team review: six agents, one bearing
 
-The harness can run one model as a review team in a shared channel: a code-basis agent settles the code editions, one agent per member checks its part, the agents ask each other with @mentions, and a checker sends wrong parts back before it writes the graded answer. On the public skybridge task, a team of Claude Sonnet 5.5 agents accepted the sliding bearing with 3.66 in. of movement; ASCE 7-22 §12.12.3 calls for 5.69 in. (6.05 in. with thermal movement) against 5 in. of travel. The task, the whole conversation and the grade are [on GitHub](https://github.com/sabaazdn73/expert-eval-harness/tree/main/docs/team-review).
+The harness can run one model as a review team in a shared channel: a code-basis agent settles the code editions, one agent per member checks its part, the agents ask each other with @mentions, and a checker sends wrong parts back before it writes the graded answer. On the public skybridge task, a team of Claude Sonnet 5.5 agents accepted the sliding bearing with 3.66 in. of movement; ASCE 7-22 §12.12.3 calls for 5.69 in. (6.05 in. with thermal movement) against 5 in. of travel. The task, the whole conversation and the grade are [on GitHub](https://github.com/sabaazdn73/expert-eval-harness/tree/main/docs/team-review), and the conversation [opens in the browser](https://sabaazdn73.github.io/expert-eval-harness/team-review/channel.html). Two more versions are ready on the same task: one agent alone holds the code text, and then the engineer of record joins the channel at the code basis, the agents' questions and the sign-off ([the three versions](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/team-review/versions.md)).
 
 <p>
 <picture>
@@ -97,6 +97,7 @@ The harness can run one model as a review team in a shared channel: a code-basis
 ### The tools behind it
 
 - **[expert-eval-harness](https://github.com/sabaazdn73/expert-eval-harness)**: runs expert tasks on Claude and Gemini models in one local sandbox and grades each answer item by item against an expert key. The grader recomputes numbers in a code sandbox, checks figures against the input files and reads the governing clause in the code library. It reports pass@k and pass^k and gates tasks on difficulty and quality.
+- **[Review Gauntlet](https://sabaazdn73.github.io/expert-eval-harness/gauntlet/)**: the 42 trials of the six review tasks on one page, each stamped approved, rejected or no answer, with the code book closed or open. Which model passed which task, trial by trial, is also [a table in the results](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/results.md#pass-or-fail-by-task-and-model).
 - **[Task pipeline dashboard](https://www.tnega.app/eval/)**: the stages and human gates for building a task; a read-only copy, without prompts, keys or traps.
 - **A code library as an MCP server**, private because the standards are licensed: search across ACI 318, ASCE 7 and FEMA and NIST guides, edition status, and an IBC adoption table.
 - **[Where the Human Belongs](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/where-the-human-belongs.md)**: which steps a person must check, such as the adopted code edition or the real site status, and which can go to AI.

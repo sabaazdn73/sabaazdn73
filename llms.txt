@@ -40,8 +40,9 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 ## AI evaluation
 
 - [expert-eval-harness](https://github.com/sabaazdn73/expert-eval-harness): runs expert tasks on Claude and Gemini models in one local sandbox and grades each answer item by item against an expert key; pass@k and pass^k, confidence intervals, difficulty and quality gates, and a team review mode.
-- [Results of the six review tasks](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/results.md)
-- [Team review on the skybridge task](https://github.com/sabaazdn73/expert-eval-harness/tree/main/docs/team-review): the task, the whole conversation between the agents and the grade.
+- [Results of the six review tasks](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/results.md), with [which model passed which task, trial by trial](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/results.md#pass-or-fail-by-task-and-model)
+- [Review Gauntlet](https://sabaazdn73.github.io/expert-eval-harness/gauntlet/): the 42 trials on one page, each stamped approved, rejected or no answer, with the code book closed or open
+- [Team review on the skybridge task](https://github.com/sabaazdn73/expert-eval-harness/tree/main/docs/team-review): the task, the whole conversation between the agents ([in the browser](https://sabaazdn73.github.io/expert-eval-harness/team-review/channel.html)) and the grade. [Three versions](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/team-review/versions.md) on the same task: agents only (run, fail), the code text held by the code-basis agent alone, and the engineer of record in the channel at the code basis, the agents' questions and the sign-off (both ready, not run yet).
 - [Where the Human Belongs](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/where-the-human-belongs.md): which steps a person must check, such as the adopted code edition, and which can go to AI.
 - [Small models on review questions](https://github.com/sabaazdn73/expert-eval-harness/tree/main/examples/lfm-structural-review): a notebook that grades Liquid AI's small LFM models on 24 review questions.
 - [Task pipeline dashboard](https://www.tnega.app/eval/): the stages and human gates for building a task (read-only, without prompts, keys or traps).
