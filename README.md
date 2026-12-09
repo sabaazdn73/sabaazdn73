@@ -136,7 +136,7 @@ Earlier research:
 | fib structuralcodes | Review comments on the ACI 318 pull requests [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347) | Those pull requests are open |
 | [OpenEnv](https://github.com/openenv/OpenEnv) | [A structural review environment](https://github.com/openenv/OpenEnv/pull/1808): review structural calculations against an answer key | Pull request open |
 | [Liquid AI cookbook](https://github.com/Liquid4All/cookbook) | [An evaluation example](https://github.com/Liquid4All/cookbook/pull/161): structural review tasks on LFM models | Pull request open |
-| [pyOMA2](https://github.com/dagghe/pyOMA2) | [A fix for the interactive mode selection](https://github.com/dagghe/pyOMA2/pull/60), with tests, and [its documentation](https://github.com/dagghe/pyOMA2/pull/61) | Pull requests open |
+| [pyOMA2](https://github.com/dagghe/pyOMA2) | [A fix for the interactive mode selection](https://github.com/dagghe/pyOMA2/pull/60), with tests, and [its documentation](https://github.com/dagghe/pyOMA2/pull/61); [a fix for multi-setup SSI](https://github.com/dagghe/pyOMA2/pull/63) with a model-order step above 1, where the stabilisation chart showed models at the wrong order ([bug report](https://github.com/dagghe/pyOMA2/issues/62)) | Pull requests open |
 
 <a id="engineering-background"></a>
 

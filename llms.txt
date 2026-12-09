@@ -68,6 +68,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - [Liquid AI cookbook #161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models. Open.
 - [pyOMA2 #60](https://github.com/dagghe/pyOMA2/pull/60): a fix for the interactive mode selection in operational modal analysis. Each picked frequency keeps its own model order, picks are right when the lowest model order (ordmin) is above zero, and the pLSCF picker opens; 11 new tests. Open.
 - [pyOMA2 #61](https://github.com/dagghe/pyOMA2/pull/61): documentation of the SHIFT + click mode selection, for issue #25. Open.
+- [pyOMA2 #63](https://github.com/dagghe/pyOMA2/pull/63): a fix for multi-setup SSI with a model-order step above 1, where the stabilisation chart showed each model at the wrong order; 2 new tests. Bug report: [#62](https://github.com/dagghe/pyOMA2/issues/62). Open.
 
 ## Engineering
 
