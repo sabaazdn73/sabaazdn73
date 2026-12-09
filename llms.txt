@@ -66,6 +66,8 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - fib structuralcodes [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347): review comments on the ACI 318 pull requests.
 - [OpenEnv #1808](https://github.com/openenv/OpenEnv/pull/1808): a structural review environment (review structural calculations against an answer key). Open.
 - [Liquid AI cookbook #161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models. Open.
+- [pyOMA2 #60](https://github.com/dagghe/pyOMA2/pull/60): a fix for the interactive mode selection in operational modal analysis. Each picked frequency keeps its own model order, picks are right when the lowest model order (ordmin) is above zero, and the pLSCF picker opens; 11 new tests. Open.
+- [pyOMA2 #61](https://github.com/dagghe/pyOMA2/pull/61): documentation of the SHIFT + click mode selection, for issue #25. Open.
 
 ## Engineering
 
