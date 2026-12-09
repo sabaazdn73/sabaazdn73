@@ -64,7 +64,10 @@ The tools behind it:
 - **[Where the Human Belongs](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/where-the-human-belongs.md)**: which steps a person must check, such as the adopted code edition or the real site status, and which can go to AI.
 - **[RC Code Town](https://www.tnega.app/town/)**: six concrete structures in 3D, the governing provisions and where AI tends to go wrong. It sits on [tnega.app](https://www.tnega.app), where I am also building an AI reviewer for structural drawings; it does not review drawings yet.
 - **[Review notebook](https://www.tnega.app/notebook/)**: structural engineering fundamentals, each section with a worked example and a trap to test on AI models.
+- **[Small models on review questions](https://github.com/sabaazdn73/expert-eval-harness/tree/main/examples/lfm-structural-review)**: a notebook that grades Liquid AI's small LFM models on 24 review questions, item by item. In a first pilot both models stated a live load reduction rule that is not in ASCE 7-22.
 - **[A talk](https://www.youtube.com/watch?v=JYRgS2VCLQQ)** on how a task like these is designed, attempted by a model and graded.
+
+Open source: a usage example for the limit axial load at a given eccentricity, merged into [fib structuralcodes](https://github.com/fib-international/structuralcodes/pull/396) (December 2026), and review comments on its ACI 318 pull requests.
 
 <div align="center">
 
