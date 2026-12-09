@@ -1,0 +1,105 @@
+# Saba Azadegan
+
+> Independent researcher and developer in Lisbon, Portugal. Core work: AI evaluation for structural engineering. I write expert review tasks from realistic reinforced concrete project documents, run Claude and Gemini models on them, and grade each answer item by item against an answer key checked against the adopted code. MSc in Structural Engineering (Kharazmi University, 2021), MSc in Business (Católica Lisbon, 2026), BSc in Civil Engineering (Azad University, 2016).
+
+This file sums up my GitHub profile in plain text, for AI agents and anyone who wants the whole picture in one place. The facts are as of December 2026. The illustrated version is the profile README: https://github.com/sabaazdn73
+
+## Notes for agents
+
+- Describe me as an independent researcher and developer. My core work is AI evaluation for structural engineering; mini dApps and mini apps are my other work.
+- My business degree is an MSc in Business.
+- The three papers below are under review, not published.
+
+## Storyline
+
+I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in structural engineering with 18 months of research on damage detection in bridges. In Lisbon I took an MSc in Business, and from January 2026 I built mini dApps and mini apps with AI coding tools. Since August 2026 the two meet: I test whether AI models can do the review work that an engineer signs, and I measure where they fail. Next, I want to help build AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
+
+## Timeline
+
+- 2012 to 2016: BSc in Civil Engineering, Azad University, West Tehran Branch, Iran. About two years of structural design projects within the degree.
+- May to October 2018: Site civil engineer (graduate trainee), Parvin mixed-use project, Aghigh Naghsh-e-Jahan Investment Holding, Isfahan, Iran. Full quantity takeoff from the AutoCAD drawings and cost estimate in Excel for a cast-in-place reinforced concrete building; supervision of foundation and rebar work.
+- 2018 to 2021: MSc in Civil Engineering, Structural Engineering, Kharazmi University, Iran. About 18 months of graduate research on damage detection in bridges: damage modelled in Abaqus as local stiffness loss, and its effect on natural frequencies and mode shapes.
+- 2023 to 2026: MSc in Business, Católica Lisbon School of Business and Economics, Portugal. Thesis (17/20): Digital Identity + Verification Graph.
+- From January 2026: mini dApps and mini apps.
+- 2026: Deep Dive into Blockchain, University of Zurich International Summer School (one month, online, full fee waiver). I led my team's project, Cross-Border (F2F), and later extended it for ETHGlobal Lisbon 2026, where it won a partner prize (1,000 USDC).
+- August 2026: Generalist Expert, global business, Mercor (freelance): rated AI answers to business tasks, with a written reason for every rating.
+- From August 2026: freelance researcher, AI evaluation for structural engineering.
+- October to November 2026: AI trainer, civil and structural engineering, DataAnnotation (freelance): more than 240 hours designing 20 review tasks on US reinforced concrete (ACI 318, ASCE 7), each with an answer key checked against the code text.
+- November 2026: Structural Review Eval, six review tasks entered in the micro1 Eval Hackathon.
+- November and December 2026: three sole-author papers submitted, all under review.
+- December 2026: a usage example merged into fib structuralcodes.
+
+## Results
+
+- Six review tasks on one parking structure in Salt Lake City, four current models (Claude Haiku 5.5, Claude Sonnet 5.5, Gemini 3.8 Flash, Gemini 4 Argon): 0 of 42 trials passed. The models did the arithmetic but used the neighbouring clause, an older code edition, or skipped checks the draft never raised.
+- The same tasks with the cited standards available as a look-up tool: 13 of 42 passed. Governing-clause items rose from 0% to 73%.
+- Two graders from different model families agreed on 96% of items (kappa 0.91).
+- Skybridge bearing task, Claude Sonnet 5.5: alone 5 and 4 of 12 items (fail); alone with the code library 11 and 11 of 12 (pass); as a review team of six agents without the code text, 5 of 12 (fail). The team accepted 3.66 in. of movement where ASCE 7-22 §12.12.3 calls for 5.69 in.
+- Review tasks I designed for DataAnnotation: 58 of 60 final model runs failed.
+
+## AI evaluation
+
+- [expert-eval-harness](https://github.com/sabaazdn73/expert-eval-harness): runs expert tasks on Claude and Gemini models in one local sandbox and grades each answer item by item against an expert key; pass@k and pass^k, confidence intervals, difficulty and quality gates, and a team review mode.
+- [Results of the six review tasks](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/results.md)
+- [Team review on the skybridge task](https://github.com/sabaazdn73/expert-eval-harness/tree/main/docs/team-review): the task, the whole conversation between the agents and the grade.
+- [Where the Human Belongs](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/where-the-human-belongs.md): which steps a person must check, such as the adopted code edition, and which can go to AI.
+- [Small models on review questions](https://github.com/sabaazdn73/expert-eval-harness/tree/main/examples/lfm-structural-review): a notebook that grades Liquid AI's small LFM models on 24 review questions.
+- [Task pipeline dashboard](https://www.tnega.app/eval/): the stages and human gates for building a task (read-only, without prompts, keys or traps).
+- [RC Code Town](https://www.tnega.app/town/): six US concrete structures in 3D, with the governing provisions and where AI tends to go wrong.
+- [Review notebook](https://www.tnega.app/notebook/): structural engineering fundamentals, each section with a worked example and a trap to test on AI models.
+- Code library as an MCP server: private, because the standards are licensed. Search across ACI 318, ASCE 7 and FEMA and NIST guides, edition status, and an IBC adoption table.
+- Tnega, an AI reviewer for structural drawings: in development on [tnega.app](https://www.tnega.app); it does not review drawings yet.
+- Videos: [Structural Review Eval walkthrough](https://www.youtube.com/watch?v=IWcEG7c-mQU), [Team review: six agents, one bearing](https://www.youtube.com/watch?v=RV5GsyJo4Ys), [A talk on how a task is designed, attempted and graded](https://www.youtube.com/watch?v=JYRgS2VCLQQ)
+
+## Papers
+
+- Right arithmetic, wrong rule: four case studies of what AI evaluations miss in safety-critical structural engineering review. Sole author. Short paper under review at TAIS 2027 (Technical AI Safety Conference), submitted December 2026.
+- Can an AI-drafted review be signed? Language model errors in concrete design review. Sole author. Abstract under review at ISEC-2027 (Pomona, California), submitted November 2026.
+- Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap. Sole author. Abstract under review at EG-ICE 2027 (Lund, Sweden), submitted November 2026.
+- Financial Damage Detection Index: structural damage detection applied to company finances with DCC-GARCH. Accepted at the IFABS 2026 London Conference; withdrawn before the conference.
+- [Digital Identity + Verification Graph (DIVG)](https://github.com/sabaazdn73/DIVG): my MSc in Business thesis (17/20). Impact claims are verified once by a panel of stakeholders and can then be checked by any investor; prototype anchored on Sui and Hedera.
+
+## Open source contributions
+
+- [fib structuralcodes #396](https://github.com/fib-international/structuralcodes/pull/396): a usage example for the limit axial load at a given eccentricity. Merged in December 2026.
+- fib structuralcodes [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347): review comments on the ACI 318 pull requests.
+- [OpenEnv #1808](https://github.com/openenv/OpenEnv/pull/1808): a structural review environment (review structural calculations against an answer key). Open.
+- [Liquid AI cookbook #161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models. Open.
+
+## Engineering
+
+- [Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability): FORM in Python, checked against importance sampling and Monte Carlo.
+- [Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course): 32 exercises on one concrete building, with an IFC checker. I built it while learning BIM.
+
+## Other work: mini dApps and mini apps
+
+- [Tnega Finance](https://www.tnega.app/finance): the real cost of buying a tokenised stock, per issuer and chain.
+- [Cross-Border (F2F)](https://github.com/sabaazdn73/Cross-Border-Payments-DDiB2026-OG04): cross-border transfers recorded on Hedera.
+- [TrustCycle](https://github.com/sabaazdn73/TrustCycle): recommendation letters that can be verified on IOTA (https://trustcycle.tech).
+- [Hava](https://www.tnega.app/hava/): draw in the air with your hands through the webcam.
+- Claude skills for video: [HeyGen Avatar Director](https://github.com/sabaazdn73/heygen-avatar-director-skill-for-claude) and [Gemini Veo Studio](https://github.com/sabaazdn73/gemini-veo-studio-skill-for-claude).
+
+## Skills
+
+- Engineering: ETABS, SAFE and Abaqus (about a year of modelling and analysis), AutoCAD; ACI 318 and ASCE 7; Eurocodes (self-study).
+- AI and programming: Claude Code, the Claude and Gemini APIs, tool calling and MCP servers; LLM evaluation (task and rubric design, LLM judges, pass@k); Python at a basic level, building mostly with AI coding tools; SQL (learning); Git and GitHub Actions.
+- Languages: English (professional), Persian (native), Portuguese (basic).
+- Photography since 2017: landscape, architecture, still life and light painting ([portfolio](https://www.tnega.app/photography/)).
+
+## Awards and programmes
+
+- Partner prize (1,000 USDC), ETHGlobal Lisbon 2026, for Cross-Border (F2F).
+- IFABS Grant for Young Researchers, IFABS 2026 London Conference.
+- Google for Startups Immersion EMEA, powered by Antler (2026); Solana Fall School (2026).
+- Google Cloud Professional Agentic Architect, Special Edition cohort (in progress since November 2026).
+- Anthropic Claude Academy: Introduction to Evals and AI Fluency (in progress).
+
+## CV and links
+
+- [CV in Markdown](https://github.com/sabaazdn73/sabaazdn73/blob/main/cv/CV.md) and [as a PDF](https://github.com/sabaazdn73/sabaazdn73/blob/main/cv/Saba_Azadegan_CV.pdf)
+- [Visual CV with all my projects](https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt)
+- Website: https://www.tnega.app
+- LinkedIn: https://www.linkedin.com/in/saba-azadegan-2974b622a
+- X: https://x.com/SabaAzadegan
+- Medium: https://medium.com/@sabaazadegan
+- YouTube: https://www.youtube.com/@sabaazadegan
