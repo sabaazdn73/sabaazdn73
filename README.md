@@ -79,6 +79,13 @@ Six review packages for one parking structure in Salt Lake City, each with drawi
 | The model with the code library as a look-up tool | 13 of 42 passed | 11 and 11 of 12: pass |
 | A review team of six agents, without the code text | only the skybridge task so far | 5 of 12: fail |
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stamps-dark.png">
+  <img src="assets/stamps-light.png" alt="The reviewer's stamp on every trial, task by task. Code book closed, without the library: 0 of 42 approved, 39 rejected, 3 no answer. Code book open, with the library: 13 of 42 approved, 19 rejected, 10 no answer; approvals on the precast screen panel connections, the skybridge sliding bearing, the concrete mixture submittals and the egress stair sliding seat, none on the special shear walls or the core wall joint RFI." width="100%">
+</picture>
+</p>
+
 The biggest jump came from access to the text of the standards. The team did not make up for it: it found the right doubt and then argued it away.
 
 <a id="team-review"></a>
