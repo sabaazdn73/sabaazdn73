@@ -23,7 +23,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - 2023 to 2026: MSc in Business, Católica Lisbon School of Business and Economics, Portugal. Thesis (17/20): Digital Identity + Verification Graph.
 - October 2025 to January 2026: the Financial Damage Detection Index paper (sole author), accepted at the IFABS 2026 London Conference.
 - 2026: Deep Dive into Blockchain, University of Zurich International Summer School (one month, online, full fee waiver): blockchain fundamentals, its uses and use cases, and programming for it. I led my team's project, Cross-Border (F2F), which we later presented at ETHGlobal Lisbon 2026, where it won a partner prize (USD 1,000).
-- August 2026: Generalist Expert, global business, Mercor (freelance): rated AI answers to business tasks, with a written reason for every rating.
+- August 2026: Generalist Expert, Mercor (freelance): rated AI answers to business tasks, with a written reason for every rating.
 - From August 2026: freelance researcher, AI evaluation for structural engineering.
 - October to November 2026: AI trainer, civil and structural engineering, DataAnnotation (freelance): more than 240 hours designing 20 review tasks on US reinforced concrete (ACI 318, ASCE 7), each with an answer key checked against the code text.
 - November 2026: Structural Review Eval, six review tasks entered in the micro1 Eval Hackathon.

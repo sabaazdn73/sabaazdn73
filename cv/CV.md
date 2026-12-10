@@ -8,11 +8,38 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Visual CV: [claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt](https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt)**
 
-## Summary
+## Profile
 
 - Independent researcher and developer with an MSc in Civil Engineering – Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are the seminar of that MSc, a review of structural health monitoring and damage detection in bridges, and site work on a reinforced concrete building.
 - **Results:** on six of my review tasks in the micro1 Eval Hackathon (Nov 2026), four current models passed 0 of 42 trials, and 13 of 42 with the cited standards available to look up. On the review tasks I designed for DataAnnotation, 58 of 60 final model runs failed.
 - **Next:** AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
+
+## Education
+
+### MSc in Business
+
+*Católica Lisbon School of Business and Economics, Portugal · 2023 to 2026 · Final average 14/20 · Taught in English*
+
+- Thesis (17/20): “Digital Identity + Verification Graph”.
+
+### MSc in Civil Engineering – Structural Engineering
+
+*Kharazmi University, Iran · 2018 to 2021 · GPA 15.75/20 (programme average 14.95/20)*
+
+- Finite Element Methods (18/20), Theory of Elasticity (18.25/20), Advanced Reinforced Concrete Structures (17.5/20); structural dynamics and seismology.
+- Seminar (18/20): a literature review of structural health monitoring and vibration-based damage detection in bridges, which I worked on for about 18 months of the programme. Coursework track: the seminar and two additional specialised courses complete the degree.
+
+### BSc in Civil Engineering
+
+*Azad University, West Tehran Branch, Iran · 2012 to 2016 · GPA 15.84/20*
+
+- About two years of structural design projects within the degree.
+
+### Deep Dive into Blockchain, International Summer School
+
+*University of Zurich, Switzerland · 2026 · One month, online · Industry Scholarship (full fee waiver, CHF 1,000)*
+
+- Blockchain fundamentals, how the technology is used and its use cases, and programming for it. I led my team’s project, Cross-Border (F2F) ([f2f-uzh.vercel.app](https://f2f-uzh.vercel.app/)), fiat-to-fiat transfers across borders settled on Hedera, which we later presented at ETHGlobal Lisbon 2026.
 
 ## AI evaluation: experience
 
@@ -28,7 +55,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 - AI agents misapply design rules in ways that simple tests miss. I spent more than 240 hours designing 20 realistic review tasks on US reinforced concrete (ACI 318, ASCE 7), each with an answer key checked against the code text and a written reason why each AI answer was right or wrong.
 
-### Generalist Expert, Global Business
+### Generalist Expert
 
 *Mercor · Remote, freelance · Aug 2026*
 
@@ -89,33 +116,6 @@ I translated damage detection in civil engineering structures into the language 
 *Aghigh Naghsh-e-Jahan Investment Holding · Isfahan, Iran · May 2018 to Oct 2018*
 
 - I did the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, so the project had reliable quantities and costs; I supervised foundation and rebar work, and supported the project manager with planning.
-
-## Education
-
-### MSc in Business
-
-*Católica Lisbon School of Business and Economics, Portugal · 2023 to 2026 · Final average 14/20 · Taught in English*
-
-- Thesis (17/20): “Digital Identity + Verification Graph”.
-
-### MSc in Civil Engineering – Structural Engineering
-
-*Kharazmi University, Iran · 2018 to 2021 · GPA 15.75/20 (programme average 14.95/20)*
-
-- Finite Element Methods (18/20), Theory of Elasticity (18.25/20), Advanced Reinforced Concrete Structures (17.5/20); structural dynamics and seismology.
-- Seminar (18/20): a literature review of structural health monitoring and vibration-based damage detection in bridges, which I worked on for about 18 months of the programme. Coursework track: the seminar and two additional specialised courses complete the degree.
-
-### BSc in Civil Engineering
-
-*Azad University, West Tehran Branch, Iran · 2012 to 2016 · GPA 15.84/20*
-
-- About two years of structural design projects within the degree.
-
-### Deep Dive into Blockchain, International Summer School
-
-*University of Zurich, Switzerland · 2026 · One month, online · Industry Scholarship (full fee waiver, CHF 1,000)*
-
-- Blockchain fundamentals, how the technology is used and its use cases, and programming for it. I led my team’s project, Cross-Border (F2F) ([f2f-uzh.vercel.app](https://f2f-uzh.vercel.app/)), fiat-to-fiat transfers across borders settled on Hedera, which we later presented at ETHGlobal Lisbon 2026.
 
 ## Awards and programmes
 
