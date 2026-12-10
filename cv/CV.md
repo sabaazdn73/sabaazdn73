@@ -10,7 +10,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 ## Summary
 
-- Independent researcher and developer with an MSc in Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are an MSc seminar that reviewed structural health monitoring and damage detection in bridges, and site work on a reinforced concrete building.
+- Independent researcher and developer with an MSc in Civil Engineering – Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are the seminar of that MSc, a review of structural health monitoring and damage detection in bridges, and site work on a reinforced concrete building.
 - **Results:** on six of my review tasks in the micro1 Eval Hackathon (Nov 2026), four current models passed 0 of 42 trials, and 13 of 42 with the cited standards available to look up. On the review tasks I designed for DataAnnotation, 58 of 60 final model runs failed.
 - **Next:** AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
 
@@ -98,7 +98,7 @@ I translated damage detection in civil engineering structures into the language 
 
 - Thesis (17/20): “Digital Identity + Verification Graph”.
 
-### MSc in Civil Engineering, Structural Engineering
+### MSc in Civil Engineering – Structural Engineering
 
 *Kharazmi University, Iran · 2018 to 2021 · GPA 15.75/20 (programme average 14.95/20)*
 

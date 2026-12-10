@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v3/hero-dark.svg">
-  <img src="assets/v3/hero-light.svg" alt="Saba Azadegan, independent researcher and developer in Lisbon. I test how AI models review structural engineering, and measure where they go wrong. MSc in Structural Engineering and MSc in Business." width="100%">
+  <img src="assets/v3/hero-light.svg" alt="Saba Azadegan, independent researcher and developer in Lisbon. I test how AI models review structural engineering, and measure where they go wrong. MSc in Civil Engineering – Structural Engineering and MSc in Business." width="100%">
 </picture>
 </p>
 
@@ -30,7 +30,7 @@ I write structural engineering review tasks from realistic project documents, ru
 <tr><td><b>Results</b></td><td>0 of 42 trials passed on six review tasks; 13 of 42 with the cited standards to look up; 58 of 60 final model runs failed the review tasks I designed for DataAnnotation</td></tr>
 <tr><td><b>Papers</b></td><td>Four sole-author papers: one accepted at the IFABS 2026 London Conference (<a href="https://github.com/sabaazdn73/financial-damage-detection-index">Financial Damage Detection Index</a>), and three under review at TAIS 2027, ISEC-2027 and EG-ICE 2027</td></tr>
 <tr><td><b>Open source</b></td><td>A usage example merged into <a href="https://github.com/fib-international/structuralcodes/pull/396">fib structuralcodes</a> (December 2026); three pull requests to <a href="https://github.com/dagghe/pyOMA2/pulls?q=author%3Asabaazdn73">pyOMA2</a> (two fixes with tests, and documentation) and <a href="https://github.com/dagghe/pyOMA2/issues/62">a bug report</a>; pull requests to <a href="https://github.com/openenv/OpenEnv/pull/1808">OpenEnv</a> and the <a href="https://github.com/Liquid4All/cookbook/pull/161">Liquid AI cookbook</a>; expert-eval-harness is listed in <a href="https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md">awesome-ai-agents</a></td></tr>
-<tr><td><b>Education</b></td><td>MSc in Structural Engineering, Kharazmi University (2021); MSc in Business, Católica Lisbon (2026); BSc in Civil Engineering, Azad University (2016)</td></tr>
+<tr><td><b>Education</b></td><td>MSc in Civil Engineering – Structural Engineering, Kharazmi University (2021); MSc in Business, Católica Lisbon (2026); BSc in Civil Engineering, Azad University (2016)</td></tr>
 <tr><td><b>CV</b></td><td><a href="https://github.com/sabaazdn73/sabaazdn73/tree/main/cv">My CV</a> in Markdown, HTML and PDF, and a <a href="https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt">visual CV</a></td></tr>
 <tr><td><b>For AI agents</b></td><td><a href="https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt">llms.txt</a>: this profile as plain text, with every link</td></tr>
 </table>
@@ -55,11 +55,11 @@ I write structural engineering review tasks from realistic project documents, ru
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v3/story-dark.svg">
-  <img src="assets/v3/story-light.svg" alt="Storyline: BSc in Civil Engineering, Azad University, 2012 to 2016; site engineer on a concrete building in Isfahan, 2018; MSc in Structural Engineering 2018 to 2021, seminar on structural health monitoring of bridges; MSc in Business, Católica Lisbon, 2023 to 2026; 2026, a paper accepted at the IFABS 2026 London Conference (Financial Damage Detection Index); AI evaluation for structural engineering from August 2026; November 2026, Structural Review Eval, 0 of 42 trials passed; December 2026, 3 papers under review and a usage example merged into fib structuralcodes. Next: AI tools whose results the engineer who signs can check." width="100%">
+  <img src="assets/v3/story-light.svg" alt="Storyline: BSc in Civil Engineering, Azad University, 2012 to 2016; site engineer on a concrete building in Isfahan, 2018; MSc in Civil Engineering – Structural Engineering 2018 to 2021, seminar on structural health monitoring of bridges; MSc in Business, Católica Lisbon, 2023 to 2026; 2026, a paper accepted at the IFABS 2026 London Conference (Financial Damage Detection Index); AI evaluation for structural engineering from August 2026; November 2026, Structural Review Eval, 0 of 42 trials passed; December 2026, 3 papers under review and a usage example merged into fib structuralcodes. Next: AI tools whose results the engineer who signs can check." width="100%">
 </picture>
 </p>
 
-I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in structural engineering, where my seminar reviewed structural health monitoring and damage detection in bridges. In Lisbon I took an MSc in Business, where I carried the idea of damage detection into finance in a paper accepted at IFABS 2026. Since August 2026 I have worked where structural engineering meets AI: I test whether AI models can do the review work that an engineer signs, and I measure where they fail.
+I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in Civil Engineering – Structural Engineering, whose seminar reviewed structural health monitoring and damage detection in bridges. In Lisbon I took an MSc in Business, where I carried the idea of damage detection into finance in a paper accepted at IFABS 2026. Since August 2026 I have worked where structural engineering meets AI: I test whether AI models can do the review work that an engineer signs, and I measure where they fail.
 
 Next, I want to help build AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
 
@@ -140,7 +140,7 @@ The harness can run one model as a review team in a shared channel: a code-basis
 ## <img src="assets/v3/tag-S-401.svg" alt="Sheet S-401" height="24"> Engineering background
 
 - **Site civil engineer (graduate trainee)**, Parvin mixed-use project, Isfahan, May to October 2018: the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, and supervision of foundation and rebar work.
-- **MSc seminar (18/20) on structural health monitoring**, Kharazmi University: a literature review of vibration-based damage detection in bridges, which I worked on for about 18 months of the programme.
+- **Seminar (18/20) of the MSc in Civil Engineering – Structural Engineering**, Kharazmi University: a literature review of structural health monitoring and vibration-based damage detection in bridges, which I worked on for about 18 months of the programme.
 - **Structural design**: about two years of design projects within the BSc, and about a year of modelling and analysis in ETABS, SAFE and Abaqus.
 - **[Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability)**: FORM in Python, checked against importance sampling and Monte Carlo.
 - **[Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course)**: 32 exercises on one concrete building, with a checker for your IFC file.
