@@ -10,7 +10,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 ## Summary
 
-- Independent researcher and developer with an MSc in Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are 18 months of graduate research on damage detection in bridges and site work on a reinforced concrete building.
+- Independent researcher and developer with an MSc in Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are an MSc seminar that reviewed structural health monitoring and damage detection in bridges, and site work on a reinforced concrete building.
 - **Results:** on six of my review tasks in the micro1 Eval Hackathon (Nov 2026), four current models passed 0 of 42 trials, and 13 of 42 with the cited standards available to look up. On the review tasks I designed for DataAnnotation, 58 of 60 final model runs failed.
 - **Next:** AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
 
@@ -84,12 +84,6 @@ I translated damage detection in civil engineering structures into the language 
 
 ## Engineering experience
 
-### Graduate Researcher, Damage Detection in Bridges
-
-*Kharazmi University, Iran · About 18 months within the MSc*
-
-- I modelled damage in bridges in Abaqus as local stiffness loss and studied how it shifts their natural frequencies and mode shapes, the basis of vibration-based structural health monitoring: damage changes a structure’s stiffness before it can be seen.
-
 ### Site Civil Engineer (graduate trainee), Parvin mixed-use project
 
 *Aghigh Naghsh-e-Jahan Investment Holding · Isfahan, Iran · May 2018 to Oct 2018*
@@ -108,7 +102,8 @@ I translated damage detection in civil engineering structures into the language 
 
 *Kharazmi University, Iran · 2018 to 2021 · GPA 15.75/20 (programme average 14.95/20)*
 
-- Finite Element Methods (18/20), Theory of Elasticity (18.25/20), Advanced Reinforced Concrete Structures (17.5/20); structural dynamics and seismology; seminar (18/20) reviewing structural health monitoring methods.
+- Finite Element Methods (18/20), Theory of Elasticity (18.25/20), Advanced Reinforced Concrete Structures (17.5/20); structural dynamics and seismology.
+- Seminar (18/20): a literature review of structural health monitoring and vibration-based damage detection in bridges, which I worked on for about 18 months of the programme. Coursework track: the seminar and two additional specialised courses complete the degree.
 
 ### BSc in Civil Engineering
 

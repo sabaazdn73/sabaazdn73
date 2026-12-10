@@ -55,11 +55,11 @@ I write structural engineering review tasks from realistic project documents, ru
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v3/story-dark.svg">
-  <img src="assets/v3/story-light.svg" alt="Storyline: BSc in Civil Engineering, Azad University, 2012 to 2016; site engineer on a concrete building in Isfahan, 2018; MSc in Structural Engineering 2018 to 2021, research on damage detection in bridges; MSc in Business, Católica Lisbon, 2023 to 2026; 2026, a paper accepted at the IFABS 2026 London Conference (Financial Damage Detection Index); AI evaluation for structural engineering from August 2026; November 2026, Structural Review Eval, 0 of 42 trials passed; December 2026, 3 papers under review and a usage example merged into fib structuralcodes. Next: AI tools whose results the engineer who signs can check." width="100%">
+  <img src="assets/v3/story-light.svg" alt="Storyline: BSc in Civil Engineering, Azad University, 2012 to 2016; site engineer on a concrete building in Isfahan, 2018; MSc in Structural Engineering 2018 to 2021, seminar on structural health monitoring of bridges; MSc in Business, Católica Lisbon, 2023 to 2026; 2026, a paper accepted at the IFABS 2026 London Conference (Financial Damage Detection Index); AI evaluation for structural engineering from August 2026; November 2026, Structural Review Eval, 0 of 42 trials passed; December 2026, 3 papers under review and a usage example merged into fib structuralcodes. Next: AI tools whose results the engineer who signs can check." width="100%">
 </picture>
 </p>
 
-I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in structural engineering with 18 months of research on damage detection in bridges. In Lisbon I took an MSc in Business, where I carried that damage detection into finance in a paper accepted at IFABS 2026. Since August 2026 I have worked where structural engineering meets AI: I test whether AI models can do the review work that an engineer signs, and I measure where they fail.
+I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in structural engineering, where my seminar reviewed structural health monitoring and damage detection in bridges. In Lisbon I took an MSc in Business, where I carried the idea of damage detection into finance in a paper accepted at IFABS 2026. Since August 2026 I have worked where structural engineering meets AI: I test whether AI models can do the review work that an engineer signs, and I measure where they fail.
 
 Next, I want to help build AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
 
@@ -140,7 +140,7 @@ The harness can run one model as a review team in a shared channel: a code-basis
 ## <img src="assets/v3/tag-S-401.svg" alt="Sheet S-401" height="24"> Engineering background
 
 - **Site civil engineer (graduate trainee)**, Parvin mixed-use project, Isfahan, May to October 2018: the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, and supervision of foundation and rebar work.
-- **Graduate research on damage detection in bridges**, Kharazmi University, about 18 months: damage modelled in Abaqus as local stiffness loss, and how it shifts natural frequencies and mode shapes.
+- **MSc seminar (18/20) on structural health monitoring**, Kharazmi University: a literature review of vibration-based damage detection in bridges, which I worked on for about 18 months of the programme.
 - **Structural design**: about two years of design projects within the BSc, and about a year of modelling and analysis in ETABS, SAFE and Abaqus.
 - **[Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability)**: FORM in Python, checked against importance sampling and Monte Carlo.
 - **[Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course)**: 32 exercises on one concrete building, with a checker for your IFC file.
