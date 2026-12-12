@@ -83,7 +83,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Task pipeline and method** *· 2026 · [tnega.app/eval](https://www.tnega.app/eval/) · [video walkthrough](https://www.youtube.com/watch?v=IWcEG7c-mQU) · JavaScript*
 
-- AI drafts task prompts and keys well but misses facts that change, such as the code edition a jurisdiction has adopted. My article [“Where the Human Belongs”](https://medium.com/@sabaazadegan/where-the-human-belongs-ab775c2fa3f7) sets out which steps the engineer must check; the pipeline page shows each hackathon task’s nine stages and results.
+- AI serves as an assistant in my method; the engineer owns the facts that change, such as the code edition a jurisdiction has adopted. My article [“Where the Human Belongs”](https://medium.com/@sabaazadegan/where-the-human-belongs-ab775c2fa3f7) sets out which steps the engineer must check; the pipeline page shows each hackathon task’s nine stages and results.
 
 **RC Code Town** *· 2026 · [tnega.app/town](https://www.tnega.app/town/) · three.js*
 
