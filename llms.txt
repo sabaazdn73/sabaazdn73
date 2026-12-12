@@ -28,7 +28,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - October to November 2026: AI trainer, civil and structural engineering, DataAnnotation (freelance): more than 240 hours designing 20 review tasks on US reinforced concrete (ACI 318, ASCE 7), each with an answer key checked against the code text.
 - November 2026: Structural Review Eval, six review tasks entered in the micro1 Eval Hackathon.
 - November and December 2026: three sole-author papers submitted, all under review.
-- December 2026: a usage example merged into fib structuralcodes; pull requests to pyOMA2, OpenEnv and the Liquid AI cookbook; closed-form reference values for a structural analysis model in IfcOpenShell; expert-eval-harness listed in awesome-ai-agents.
+- December 2026: a usage example merged into fib structuralcodes; pull requests to pyOMA2, OpenEnv and the Liquid AI cookbook; closed-form reference values for a structural analysis model in IfcOpenShell; expert-eval-harness listed in awesome-ai-agents and awesome-ai-eval.
 
 ## Results
 
@@ -40,7 +40,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 
 ## Open source contributions
 
-Status as of 12 December 2026: one pull request merged, six pull requests open, one listing, and structural checks for IfcOpenShell's analysis models.
+Status as of 12 December 2026: two pull requests merged, six open, expert-eval-harness listed in two curated lists (awesome-ai-agents and awesome-ai-eval), and structural checks for IfcOpenShell's analysis models.
 
 - [fib structuralcodes #396](https://github.com/fib-international/structuralcodes/pull/396): a usage example for the limit axial load at a given eccentricity. Merged on 9 December 2026.
 - fib structuralcodes [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347): review comments on the pull requests that add ACI 318-19 and ACI 318-25. Those pull requests are open.
@@ -53,7 +53,8 @@ Status as of 12 December 2026: one pull request merged, six pull requests open, 
 - [IfcOpenShell #10191](https://github.com/IfcOpenShell/IfcOpenShell/issues/10191): a comment from the analysis side on how structural analysis models should share placements and vertices, so that a joint moves with every member attached to it. Open discussion, November 2026.
 - [IfcOpenShell analysis-models #6, review comment](https://github.com/IfcOpenShell/analysis-models/pull/6#issuecomment-7654047173): in building_02_connected, 130 secondary-beam ends that were hinged in building_02 (the ETABS export) are made rigid, while 55 ends of the same detail keep the hinge; I suggested keeping the release so the model stays comparable with ETABS. Pull request open, 12 December 2026.
 - [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md): expert-eval-harness is listed under Evaluation Frameworks, from my [submission](https://github.com/slavakurilyak/awesome-ai-agents/issues/1112). Listed on 9 December 2026.
-- [awesome-ai-eval #87](https://github.com/Vvkmnn/awesome-ai-eval/pull/87): adds expert-eval-harness to the list. Open.
+- [awesome-ai-eval #87](https://github.com/Vvkmnn/awesome-ai-eval/pull/87): adds expert-eval-harness to the list. Merged on 12 December 2026; listed under Tools > Frameworks.
+- [awesome-civil-engineering #80](https://github.com/QuantumNovice/awesome-civil-engineering/pull/80): adds the Open Structural BIM Course to BIM & Digital Twins. Open.
 
 ## AI evaluation
 
