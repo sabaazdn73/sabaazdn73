@@ -130,7 +130,7 @@ The harness can run one model as a review team in a shared channel: a code-basis
 - **A code library as an MCP server**, private because the standards are licensed: search across ACI 318, ASCE 7 and FEMA and NIST guides, edition status, and an IBC adoption table.
 - **[Where the Human Belongs](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/where-the-human-belongs.md)**: which steps a person must check, such as the adopted code edition or the real site status, and where AI assists.
 - **[RC Code Town](https://www.tnega.app/town/)**: six US concrete structures in 3D, the governing provisions and where AI tends to go wrong. It sits on [tnega.app](https://www.tnega.app), where I am also building an AI reviewer for structural drawings.
-- **[Review notebook](https://www.tnega.app/notebook/)**: structural engineering fundamentals, each section with a worked example and a trap to test on AI models.
+- **[Review notebook](https://www.tnega.app/notebook/)**: structural engineering fundamentals, each section with a worked example and a trap to test on AI models. The bridge modules follow one real bridge, railway bridge KW51 in Leuven, from its open drawings, finite element model and monitoring data; the first, [bridge types and choosing the system](https://www.tnega.app/notebook/bridge-types/), is written.
 - **[Small models on review questions](https://github.com/sabaazdn73/expert-eval-harness/tree/main/examples/lfm-structural-review)**: a notebook that grades Liquid AI's small LFM models on 24 review questions, item by item. In a pilot both models stated a live load reduction rule that is not in ASCE 7-22.
 - **[A talk](https://www.youtube.com/watch?v=JYRgS2VCLQQ)** on how a task like these is designed, attempted by a model and graded.
 

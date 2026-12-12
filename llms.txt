@@ -65,7 +65,7 @@ Status as of 12 December 2026: one pull request merged, six pull requests open, 
 - [Small models on review questions](https://github.com/sabaazdn73/expert-eval-harness/tree/main/examples/lfm-structural-review): a notebook that grades Liquid AI's small LFM models on 24 review questions.
 - [Task pipeline dashboard](https://www.tnega.app/eval/): the stages and human gates for building a task (read-only, without prompts, keys or traps).
 - [RC Code Town](https://www.tnega.app/town/): six US concrete structures in 3D, with the governing provisions and where AI tends to go wrong.
-- [Review notebook](https://www.tnega.app/notebook/): structural engineering fundamentals, each section with a worked example and a trap to test on AI models.
+- [Review notebook](https://www.tnega.app/notebook/): structural engineering fundamentals, each section with a worked example and a trap to test on AI models. Bridge module B1 (https://www.tnega.app/notebook/bridge-types/) reads railway bridge KW51 in Leuven from its open drawings, model and monitoring data (KU Leuven, CC BY-NC-SA 4.0).
 - Code library as an MCP server: private, because the standards are licensed. Search across ACI 318, ASCE 7 and FEMA and NIST guides, edition status, and an IBC adoption table.
 - Tnega: the AI reviewer for structural drawings I am building, on [tnega.app](https://www.tnega.app).
 - Videos: [Structural Review Eval walkthrough](https://www.youtube.com/watch?v=IWcEG7c-mQU), [Team review: six agents, one bearing](https://www.youtube.com/watch?v=RV5GsyJo4Ys), [A talk on how a task is designed, attempted and graded](https://www.youtube.com/watch?v=JYRgS2VCLQQ)
