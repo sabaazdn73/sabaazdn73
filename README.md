@@ -52,6 +52,7 @@ In short: one pull request merged, six pull requests open, one listing, and stru
 | [Liquid AI cookbook](https://github.com/Liquid4All/cookbook) | Pull request [#161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models | Open |
 | [IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | Issue [analysis-models #7](https://github.com/IfcOpenShell/analysis-models/issues/7): closed-form reference values for the beam_01 analysis model, checked against the existing cantilever_01 results | Open |
 | IfcOpenShell | A [comment](https://github.com/IfcOpenShell/IfcOpenShell/issues/10191) from the analysis side on how structural analysis models should share placements and vertices | Open discussion |
+| IfcOpenShell | A [review comment](https://github.com/IfcOpenShell/analysis-models/pull/6#issuecomment-7654047173) on analysis-models pull request #6: 130 secondary-beam ends made rigid where the ETABS model had them hinged, against 55 of the same detail kept hinged | Pull request open |
 | [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) | [Submission](https://github.com/slavakurilyak/awesome-ai-agents/issues/1112) of expert-eval-harness | Listed under [Evaluation Frameworks](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md), 9 December 2026 |
 | [awesome-ai-eval](https://github.com/Vvkmnn/awesome-ai-eval) | Pull request [#87](https://github.com/Vvkmnn/awesome-ai-eval/pull/87): adds expert-eval-harness to the list | Open |
 

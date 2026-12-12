@@ -51,7 +51,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 - Open-source contributions on GitHub:
     - **fib structuralcodes** (Python library for the Eurocodes and the fib Model Code): a usage example for the limit axial load at a given eccentricity (merged); review comments on the pull requests that add ACI 318-19 and ACI 318-25.
     - **pyOMA2** (operational modal analysis in Python): a bug report, two fixes with tests and documentation (pull requests open).
-    - **IfcOpenShell** (BIM and IFC library): closed-form reference values for a structural analysis model, and a design comment (open).
+    - **IfcOpenShell** (BIM and IFC library): closed-form reference values for a structural analysis model, and review comments (open).
     - **OpenEnv:** a structural review environment that scores calculations against an answer key; **Liquid AI cookbook:** an evaluation example on small models (pull requests open).
 
 
