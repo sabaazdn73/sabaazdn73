@@ -1,11 +1,11 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v3/hero-dark.svg">
-  <img src="assets/v3/hero-light.svg" alt="Saba Azadegan, independent researcher and developer in Lisbon. I test how AI models review structural engineering, and measure where they go wrong. MSc in Civil Engineering – Structural Engineering and MSc in Business." width="100%">
+  <img src="assets/v3/hero-light.svg" alt="Saba Azadegan, independent researcher and developer in Lisbon. I test how AI models review structural engineering, and measure where they go wrong. MSc in Civil Engineering - Structural Engineering and MSc in Business." width="100%">
 </picture>
 </p>
 
-I write structural engineering review tasks from realistic project documents, run current AI models on them, and grade every answer item by item against an answer key checked against the adopted code. The harness is open source, and the results are in three papers under review. I also contribute to open-source engineering and AI tools: a usage example merged into fib structuralcodes, and pull requests to pyOMA2, OpenEnv and the Liquid AI cookbook.
+I write structural engineering review tasks from realistic project documents, run current AI models on them, and grade every answer item by item against an answer key checked against the adopted code. The harness is open source, and the results are in three papers under review. I also contribute to open-source engineering and AI tools: a usage example merged into fib structuralcodes, pull requests to pyOMA2, OpenEnv and the Liquid AI cookbook, and closed-form reference values for a structural analysis model in IfcOpenShell.
 
 <p>
 <picture>
@@ -29,8 +29,8 @@ I write structural engineering review tasks from realistic project documents, ru
 <tr><td><b>Start here</b></td><td><a href="https://github.com/sabaazdn73/expert-eval-harness">expert-eval-harness</a>, then the <a href="#open-source">open-source contributions</a>, the <a href="#team-review">team review</a> and the <a href="#papers">papers</a></td></tr>
 <tr><td><b>Results</b></td><td>0 of 42 trials passed on six review tasks; 13 of 42 with the cited standards to look up; 58 of 60 final model runs failed the review tasks I designed for DataAnnotation</td></tr>
 <tr><td><b>Papers</b></td><td>Four sole-author papers: one accepted at the IFABS 2026 London Conference (<a href="https://github.com/sabaazdn73/financial-damage-detection-index">Financial Damage Detection Index</a>), and three under review at TAIS 2027, ISEC-2027 and EG-ICE 2027</td></tr>
-<tr><td><b>Open source</b></td><td>A usage example merged into <a href="https://github.com/fib-international/structuralcodes/pull/396">fib structuralcodes</a> (December 2026); three pull requests to <a href="https://github.com/dagghe/pyOMA2/pulls?q=author%3Asabaazdn73">pyOMA2</a> (two fixes with tests, and documentation) and <a href="https://github.com/dagghe/pyOMA2/issues/62">a bug report</a>; pull requests to <a href="https://github.com/openenv/OpenEnv/pull/1808">OpenEnv</a> and the <a href="https://github.com/Liquid4All/cookbook/pull/161">Liquid AI cookbook</a>; expert-eval-harness is listed in <a href="https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md">awesome-ai-agents</a></td></tr>
-<tr><td><b>Education</b></td><td>MSc in Civil Engineering – Structural Engineering, Kharazmi University (2021); MSc in Business, Católica Lisbon (2026); BSc in Civil Engineering, Azad University (2016)</td></tr>
+<tr><td><b>Open source</b></td><td>Merged: a usage example in <a href="https://github.com/fib-international/structuralcodes/pull/396">fib structuralcodes</a> (December 2026). Open: three pull requests to <a href="https://github.com/dagghe/pyOMA2/pulls?q=author%3Asabaazdn73">pyOMA2</a> and <a href="https://github.com/dagghe/pyOMA2/issues/62">a bug report</a>, pull requests to <a href="https://github.com/openenv/OpenEnv/pull/1808">OpenEnv</a> and the <a href="https://github.com/Liquid4All/cookbook/pull/161">Liquid AI cookbook</a>, and <a href="https://github.com/IfcOpenShell/analysis-models/issues/7">reference values</a> for a structural analysis model in IfcOpenShell. Listed: expert-eval-harness in <a href="https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md">awesome-ai-agents</a>. <a href="#open-source">Details</a></td></tr>
+<tr><td><b>Education</b></td><td>MSc in Civil Engineering - Structural Engineering, Kharazmi University (2021); MSc in Business, Católica Lisbon (2026); BSc in Civil Engineering, Azad University (2016)</td></tr>
 <tr><td><b>CV</b></td><td><a href="https://github.com/sabaazdn73/sabaazdn73/tree/main/cv">My CV</a> in Markdown, HTML and PDF, and a <a href="https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt">visual CV</a></td></tr>
 <tr><td><b>For AI agents</b></td><td><a href="https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt">llms.txt</a>: this profile as plain text, with every link</td></tr>
 </table>
@@ -39,14 +39,21 @@ I write structural engineering review tasks from realistic project documents, ru
 
 ## <img src="assets/v3/tag-S-301.svg" alt="Sheet S-301" height="24"> Open-source contributions
 
-| Project | My contribution | Status |
+In short: one pull request merged, six pull requests open, one listing, and structural checks for IfcOpenShell's analysis models.
+
+| Project | What I sent | Status |
 |---|---|---|
-| [fib structuralcodes](https://github.com/fib-international/structuralcodes) | [A usage example](https://github.com/fib-international/structuralcodes/pull/396) for the limit axial load at a given eccentricity | Merged, December 2026 |
-| fib structuralcodes | Review comments on the ACI 318 pull requests [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347) | Those pull requests are open |
-| [pyOMA2](https://github.com/dagghe/pyOMA2) | [A fix for the interactive mode selection](https://github.com/dagghe/pyOMA2/pull/60), with tests, and [its documentation](https://github.com/dagghe/pyOMA2/pull/61); [a fix for multi-setup SSI](https://github.com/dagghe/pyOMA2/pull/63) with a model-order step above 1, where the stabilisation chart showed models at the wrong order ([bug report](https://github.com/dagghe/pyOMA2/issues/62)) | Pull requests open |
-| [OpenEnv](https://github.com/openenv/OpenEnv) | [A structural review environment](https://github.com/openenv/OpenEnv/pull/1808): review structural calculations against an answer key | Pull request open |
-| [Liquid AI cookbook](https://github.com/Liquid4All/cookbook) | [An evaluation example](https://github.com/Liquid4All/cookbook/pull/161): structural review tasks on LFM models | Pull request open |
-| [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) | expert-eval-harness, listed under [Evaluation Frameworks](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md) from [my submission](https://github.com/slavakurilyak/awesome-ai-agents/issues/1112) | Listed, December 2026 |
+| [fib structuralcodes](https://github.com/fib-international/structuralcodes) | Pull request [#396](https://github.com/fib-international/structuralcodes/pull/396): a usage example for the limit axial load at a given eccentricity | Merged, 9 December 2026 |
+| fib structuralcodes | Review comments on pull requests [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347), which add ACI 318-19 and ACI 318-25 | Those pull requests are open |
+| [pyOMA2](https://github.com/dagghe/pyOMA2) | Pull request [#60](https://github.com/dagghe/pyOMA2/pull/60): a fix for the interactive mode selection, with 11 tests | Open |
+| pyOMA2 | Pull request [#61](https://github.com/dagghe/pyOMA2/pull/61): documentation of the SHIFT + click mode selection | Open |
+| pyOMA2 | Bug report [#62](https://github.com/dagghe/pyOMA2/issues/62) and pull request [#63](https://github.com/dagghe/pyOMA2/pull/63): a fix for multi-setup SSI with a model-order step above 1, where the stabilisation chart showed models at the wrong order, with 2 tests | Open |
+| [OpenEnv](https://github.com/openenv/OpenEnv) | Pull request [#1808](https://github.com/openenv/OpenEnv/pull/1808): a structural review environment that scores calculations against an answer key | Open |
+| [Liquid AI cookbook](https://github.com/Liquid4All/cookbook) | Pull request [#161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models | Open |
+| [IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | Issue [analysis-models #7](https://github.com/IfcOpenShell/analysis-models/issues/7): closed-form reference values for the beam_01 analysis model, checked against the existing cantilever_01 results | Open |
+| IfcOpenShell | A [comment](https://github.com/IfcOpenShell/IfcOpenShell/issues/10191) from the analysis side on how structural analysis models should share placements and vertices | Open discussion |
+| [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) | [Submission](https://github.com/slavakurilyak/awesome-ai-agents/issues/1112) of expert-eval-harness | Listed under [Evaluation Frameworks](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md), 9 December 2026 |
+| [awesome-ai-eval](https://github.com/Vvkmnn/awesome-ai-eval) | Pull request [#87](https://github.com/Vvkmnn/awesome-ai-eval/pull/87): adds expert-eval-harness to the list | Open |
 
 <a id="storyline"></a>
 
@@ -55,11 +62,11 @@ I write structural engineering review tasks from realistic project documents, ru
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v3/story-dark.svg">
-  <img src="assets/v3/story-light.svg" alt="Storyline: BSc in Civil Engineering, Azad University, 2012 to 2016; site engineer on a concrete building in Isfahan, 2018; MSc in Civil Engineering – Structural Engineering 2018 to 2021, seminar on structural health monitoring of bridges; MSc in Business, Católica Lisbon, 2023 to 2026; 2026, a paper accepted at the IFABS 2026 London Conference (Financial Damage Detection Index); AI evaluation for structural engineering from August 2026; November 2026, Structural Review Eval, 0 of 42 trials passed; December 2026, 3 papers under review and a usage example merged into fib structuralcodes. Next: AI tools whose results the engineer who signs can check." width="100%">
+  <img src="assets/v3/story-light.svg" alt="Storyline: BSc in Civil Engineering, Azad University, 2012 to 2016; site engineer on a concrete building in Isfahan, 2018; MSc in Civil Engineering - Structural Engineering 2018 to 2021, seminar on structural health monitoring of bridges; MSc in Business, Católica Lisbon, 2023 to 2026; 2026, a paper accepted at the IFABS 2026 London Conference (Financial Damage Detection Index); AI evaluation for structural engineering from August 2026; November 2026, Structural Review Eval, 0 of 42 trials passed; December 2026, 3 papers under review and a usage example merged into fib structuralcodes. Next: AI tools whose results the engineer who signs can check." width="100%">
 </picture>
 </p>
 
-I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in Civil Engineering – Structural Engineering, whose seminar reviewed structural health monitoring and damage detection in bridges. In Lisbon I took an MSc in Business, where I carried the idea of damage detection into finance in a paper accepted at IFABS 2026. Since August 2026 I have worked where structural engineering meets AI: I test whether AI models can do the review work that an engineer signs, and I measure where they fail.
+I trained and worked as a structural engineer: a BSc in civil engineering, site work on a reinforced concrete building in 2018, and an MSc in Civil Engineering - Structural Engineering, whose seminar reviewed structural health monitoring and damage detection in bridges. In Lisbon I took an MSc in Business, where I carried the idea of damage detection into finance in a paper accepted at IFABS 2026. Since August 2026 I have worked where structural engineering meets AI: I test whether AI models can do the review work that an engineer signs, and I measure where they fail.
 
 Next, I want to help build AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.
 
@@ -140,7 +147,7 @@ The harness can run one model as a review team in a shared channel: a code-basis
 ## <img src="assets/v3/tag-S-401.svg" alt="Sheet S-401" height="24"> Engineering background
 
 - **Site civil engineer (graduate trainee)**, Parvin mixed-use project, Isfahan, May to October 2018: the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, and supervision of foundation and rebar work.
-- **Seminar (18/20) of the MSc in Civil Engineering – Structural Engineering**, Kharazmi University: a literature review of structural health monitoring and vibration-based damage detection in bridges, which I worked on for about 18 months of the programme.
+- **Seminar (18/20) of the MSc in Civil Engineering - Structural Engineering**, Kharazmi University: a literature review of structural health monitoring and vibration-based damage detection in bridges.
 - **Structural design**: about two years of design projects within the BSc, and about a year of modelling and analysis in ETABS, SAFE and Abaqus.
 - **[Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability)**: FORM in Python, checked against importance sampling and Monte Carlo.
 - **[Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course)**: 32 exercises on one concrete building, with a checker for your IFC file.

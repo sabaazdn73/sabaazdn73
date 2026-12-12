@@ -40,7 +40,7 @@
 <p><strong>Visual CV: <a href="https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt">claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt</a></strong></p>
 <h2>Profile</h2>
 <ul>
-<li>Independent researcher and developer with an MSc in Civil Engineering – Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are the seminar of that MSc, a review of structural health monitoring and damage detection in bridges, and site work on a reinforced concrete building.</li>
+<li>Independent researcher and developer with an MSc in Civil Engineering - Structural Engineering (Kharazmi University) and an MSc in Business (Católica Lisbon). My main work is AI evaluation for structural engineering: I write expert review tasks from realistic project documents, measure how often AI models get the code checks right and report where they fail. Behind this are the seminar of that MSc, a review of structural health monitoring and damage detection in bridges, and site work on a reinforced concrete building.</li>
 <li><strong>Results:</strong> on six of my review tasks in the micro1 Eval Hackathon (Nov 2026), four current models passed 0 of 42 trials, and 13 of 42 with the cited standards available to look up. On the review tasks I designed for DataAnnotation, 58 of 60 final model runs failed.</li>
 <li><strong>Next:</strong> AI tools for structural engineers whose results are mechanically sound and can be checked by the engineer who signs them.</li>
 </ul>
@@ -50,11 +50,11 @@
 <ul>
 <li>Thesis (17/20): “Digital Identity + Verification Graph”.</li>
 </ul>
-<h3>MSc in Civil Engineering – Structural Engineering</h3>
+<h3>MSc in Civil Engineering - Structural Engineering</h3>
 <p><em>Kharazmi University, Iran · 2018 to 2021 · GPA 15.75/20 (programme average 14.95/20)</em></p>
 <ul>
 <li>Finite Element Methods (18/20), Theory of Elasticity (18.25/20), Advanced Reinforced Concrete Structures (17.5/20); structural dynamics and seismology.</li>
-<li>Seminar (18/20): a literature review of structural health monitoring and vibration-based damage detection in bridges, which I worked on for about 18 months of the programme. Coursework track: the seminar and two additional specialised courses complete the degree.</li>
+<li>Seminar (18/20): a literature review of structural health monitoring and vibration-based damage detection in bridges. Coursework track: the seminar and two additional specialised courses complete the degree.</li>
 </ul>
 <h3>BSc in Civil Engineering</h3>
 <p><em>Azad University, West Tehran Branch, Iran · 2012 to 2016 · GPA 15.84/20</em></p>
@@ -64,13 +64,20 @@
 <h3>Deep Dive into Blockchain, International Summer School</h3>
 <p><em>University of Zurich, Switzerland · 2026 · One month, online · Industry Scholarship (full fee waiver, CHF 1,000)</em></p>
 <ul>
-<li>Blockchain fundamentals, how the technology is used and its use cases, and programming for it. I led my team’s project, Cross-Border (F2F) (<a href="https://f2f-uzh.vercel.app/">f2f-uzh.vercel.app</a>), fiat-to-fiat transfers across borders settled on Hedera, which we later presented at ETHGlobal Lisbon 2026.</li>
+<li>Blockchain fundamentals, use cases and programming. I led my team’s project, Cross-Border (F2F) (<a href="https://f2f-uzh.vercel.app/">f2f-uzh.vercel.app</a>), fiat-to-fiat transfers across borders settled on Hedera, which we later presented at ETHGlobal Lisbon 2026.</li>
 </ul>
-<h2>AI evaluation: experience</h2>
+<h2>Experience</h2>
 <h3>Freelance Researcher, AI Evaluation for Structural Engineering</h3>
 <p><em>Remote, freelance · Aug 2026 to present</em></p>
 <ul>
-<li>I write expert review tasks from realistic reinforced concrete project documents and test Claude and Gemini models on them with my own open-source harness (below), because AI models are being tried for structural review without a clear measure of how often they get code checks right.</li>
+<li>I write expert review tasks from realistic reinforced concrete project documents and test Claude and Gemini models on them with my own open-source harness (see Projects), because AI models are being tried for structural review without a clear measure of how often they get code checks right.</li>
+<li>Open-source contributions on GitHub:<ul>
+<li><strong>fib structuralcodes</strong> (Python library for the Eurocodes and the fib Model Code): a usage example for the limit axial load at a given eccentricity (merged); review comments on the pull requests that add ACI 318-19 and ACI 318-25.</li>
+<li><strong>pyOMA2</strong> (operational modal analysis in Python): a bug report, two fixes with tests and documentation (pull requests open).</li>
+<li><strong>IfcOpenShell</strong> (BIM and IFC library): closed-form reference values for a structural analysis model, and a design comment (open).</li>
+<li><strong>OpenEnv:</strong> a structural review environment that scores calculations against an answer key; <strong>Liquid AI cookbook:</strong> an evaluation example on small models (pull requests open).</li>
+</ul>
+</li>
 </ul>
 <h3>AI Trainer, Civil and Structural Engineering</h3>
 <p><em>DataAnnotation (Surge AI) · Remote, freelance · Oct 2026 to Nov 2026</em></p>
@@ -82,17 +89,17 @@
 <ul>
 <li>I rated AI answers to business tasks for accuracy, reasoning, instruction-following and usefulness, with a written reason for every rating, because such answers can sound right and still be wrong.</li>
 </ul>
-<h2>AI evaluation: projects</h2>
+<h3>Site Civil Engineer (graduate trainee), Parvin mixed-use project</h3>
+<p><em>Aghigh Naghsh-e-Jahan Investment Holding · Isfahan, Iran · May 2018 to Oct 2018</em></p>
+<ul>
+<li>I did the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, so the project had reliable quantities and costs; I supervised foundation and rebar work, and supported the project manager with planning.</li>
+</ul>
+<h2>Projects</h2>
 <p><strong>Expert eval harness</strong> <em>· 2026 · <a href="https://github.com/sabaazdn73/expert-eval-harness">github.com/sabaazdn73/expert-eval-harness</a> · Python, Claude and Gemini APIs, GitHub Actions</em></p>
 <ul>
 <li>Runs each task several times per model and scores every answer item by item against the expert key, with pass@k, pass^k, confidence intervals and difficulty and quality gates, because a single answer says little about how reliably a model handles expert work.</li>
-<li>On the hackathon tasks two LLM judges from different model families agreed on 96% of items; every disagreement goes to a human expert.</li>
-<li>A team review mode runs one model as a review team in a shared channel, with a checker that sends wrong parts back (<a href="https://www.youtube.com/watch?v=RV5GsyJo4Ys">video</a>).</li>
-</ul>
-<p><strong>Structural review on Liquid AI’s small models</strong> <em>· Dec 2026 · example in the harness · Python notebook, llama-server</em></p>
-<ul>
-<li>Small models that run on a laptop are starting to be used for engineering questions. A notebook scores any OpenAI-compatible model on 24 structural review tasks, item by item against the key.</li>
-<li>In a pilot on six tasks, LFM2.5-24B-A2B earned 10 of 16 items and LFM3-1.7B 4 of 16: both stated a live load reduction rule that is not in ASCE 7-22, and one gave the right uplift at a support for the wrong reason, which only reading the answer shows.</li>
+<li>Two LLM judges from different model families agreed on 96% of items; every disagreement goes to a human expert. A team review mode runs one model as a review team in a shared channel (<a href="https://www.youtube.com/watch?v=RV5GsyJo4Ys">video</a>).</li>
+<li>A notebook scores any OpenAI-compatible model on 24 structural review tasks; in a pilot on six of them, Liquid AI's LFM2.5-24B-A2B earned 10 of 16 items and LFM3-1.7B 4 of 16, and both stated a live load reduction rule that is not in ASCE 7-22.</li>
 </ul>
 <p><strong>Task pipeline and method</strong> <em>· 2026 · <a href="https://www.tnega.app/eval/">tnega.app/eval</a> · <a href="https://www.youtube.com/watch?v=IWcEG7c-mQU">video walkthrough</a> · JavaScript</em></p>
 <ul>
@@ -108,24 +115,13 @@
 </ul>
 <h2>Papers</h2>
 <p><strong>Right arithmetic, wrong rule: four case studies of what AI evaluations miss in safety-critical structural engineering review</strong> <em>· Sole author · short paper under review, TAIS 2027 (Technical AI Safety Conference) · submitted Dec 2026</em></p>
-<p>The same kind of review work in four evaluation settings: expert tasks for an AI-training platform, held-out review tasks on four commercial models, a six-agent review team that raised the correct doubt and then argued it away, and a commercial engineering app builder whose app understated a bending moment by a factor of 1,000 while its own validation step reported it as working. The models did the computation well and failed at choosing the governing rule and code edition, and at checking whether a value is true; the paper gives eight practices in which the engineer who signs the review stays the final check.</p>
+<p>The same kind of review work in four evaluation settings: expert tasks for an AI-training platform, held-out review tasks on four commercial models, a six-agent review team that raised the correct doubt and then argued it away, and a commercial engineering app builder whose app understated a bending moment by a factor of 1,000 while its own validation step reported it as working. The models did the computation well and failed at choosing the governing rule and code edition, and at checking whether a value is true.</p>
 <p><strong>Can an AI-drafted review be signed? Language model errors in concrete design review</strong> <em>· Sole author · abstract under review, ISEC-2027 (Pomona, California) · submitted Nov 2026</em></p>
-<p>A design review is only useful if an engineer can sign it. On six review tasks on fictional reinforced concrete projects (a submittal, a request for information or a delegated design), the study classifies model errors by what they would mean in a signed review (life safety, durability or cost) and gives a checklist for the engineer of record. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.</p>
+<p>Model errors on six review tasks classified by what they would mean in a signed review (life safety, durability or cost), with a checklist for the engineer of record. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.</p>
 <p><strong>Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap</strong> <em>· Sole author · abstract under review, EG-ICE 2027 (Lund, Sweden) · submitted Nov 2026</em></p>
 <p>The same tasks, seen from the evaluation method: the failures came from the governing rule or code edition, not from arithmetic.</p>
 <p><strong>Financial Damage Detection Index (FDDI): A DCC-GARCH Framework for Financial Fragility Detection</strong> <em>· Sole author · accepted, IFABS 2026 London Conference, Research Paper track · <a href="https://github.com/sabaazdn73/financial-damage-detection-index">on GitHub</a></em></p>
 <p>I translated damage detection in civil engineering structures into the language of finance, as an index of a firm's financial fragility (review score 7.4/10).</p>
-<h2>Open source</h2>
-<ul>
-<li><strong>fib structuralcodes:</strong> a usage example for the limit axial load at a given eccentricity, merged (Dec 2026), and review comments on the ACI 318 pull requests. <strong>pyOMA2</strong> (operational modal analysis): two fixes with tests and the documentation of the mode selection (open).</li>
-<li><strong>OpenEnv:</strong> a structural review environment; <strong>Liquid AI cookbook:</strong> an evaluation example (both open). My expert-eval-harness is listed in awesome-ai-agents.</li>
-</ul>
-<h2>Engineering experience</h2>
-<h3>Site Civil Engineer (graduate trainee), Parvin mixed-use project</h3>
-<p><em>Aghigh Naghsh-e-Jahan Investment Holding · Isfahan, Iran · May 2018 to Oct 2018</em></p>
-<ul>
-<li>I did the full quantity takeoff from the AutoCAD drawings and the cost estimate in Excel for a cast-in-place reinforced concrete building, so the project had reliable quantities and costs; I supervised foundation and rebar work, and supported the project manager with planning.</li>
-</ul>
 <h2>Awards and programmes</h2>
 <ul>
 <li>Partner prize (USD 1,000), ETHGlobal Lisbon 2026, for Cross-Border (F2F).</li>
