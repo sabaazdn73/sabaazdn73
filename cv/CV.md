@@ -91,7 +91,8 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Review notebook** *· 2026 · [tnega.app/notebook](https://www.tnega.app/notebook/) · Python*
 
-- An evaluator has to know structural fundamentals to judge a model’s reasoning. Each section gives the idea, a worked example, a practice problem and a trap to test on AI models, with every number computed in a script; three modules: 82 sections, 85 figures, 24 harness tasks.
+- An evaluator has to know structural fundamentals to judge a model’s reasoning. Each section gives the idea, a worked example, a practice problem and a trap to test on AI models, with every number computed in a script; five modules: 99 sections, 99 figures, 40 harness tasks.
+- Bridge module B11 reads 15 months of monitoring data from railway bridge KW51 (KU Leuven): I took the temperature effect out of the hourly natural frequencies, and daily Hotelling T² and MEWMA control charts flagged the first day of the 2019 retrofit ([page](https://www.tnega.app/notebook/inspection-monitoring/)).
 
 ## Papers
 
