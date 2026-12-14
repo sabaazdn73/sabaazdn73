@@ -28,7 +28,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - October to November 2026: AI trainer, civil and structural engineering, DataAnnotation (freelance): more than 240 hours designing 20 review tasks on US reinforced concrete (ACI 318, ASCE 7), each with an answer key checked against the code text.
 - November 2026: Structural Review Eval, six review tasks entered in the micro1 Eval Hackathon.
 - November and December 2026: three sole-author papers submitted, all under review.
-- December 2026: a usage example merged into fib structuralcodes; pull requests to pyOMA2, OpenEnv and the Liquid AI cookbook; closed-form reference values for a structural analysis model in IfcOpenShell; expert-eval-harness listed in awesome-ai-agents and awesome-ai-eval.
+- December 2026: a usage example merged into fib structuralcodes; an evaluation example merged into the Liquid AI cookbook; closed-form reference values merged into IfcOpenShell's analysis models; pull requests to pyOMA2 and OpenEnv; expert-eval-harness listed in awesome-ai-agents and awesome-ai-eval.
 
 ## Results
 
@@ -40,7 +40,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 
 ## Open source contributions
 
-Status as of 13 December 2026: two pull requests merged, seven open, expert-eval-harness listed in two curated lists (awesome-ai-agents and awesome-ai-eval), and structural checks for IfcOpenShell's analysis models.
+Status as of 14 December 2026: four pull requests merged, five open, expert-eval-harness listed in two curated lists (awesome-ai-agents and awesome-ai-eval), and structural checks for IfcOpenShell's analysis models.
 
 - [fib structuralcodes #396](https://github.com/fib-international/structuralcodes/pull/396): a usage example for the limit axial load at a given eccentricity. Merged on 9 December 2026.
 - fib structuralcodes [#343](https://github.com/fib-international/structuralcodes/pull/343) and [#347](https://github.com/fib-international/structuralcodes/pull/347): review comments on the pull requests that add ACI 318-19 and ACI 318-25. Those pull requests are open.
@@ -48,8 +48,8 @@ Status as of 13 December 2026: two pull requests merged, seven open, expert-eval
 - [pyOMA2 #61](https://github.com/dagghe/pyOMA2/pull/61): documentation of the SHIFT + click mode selection, for issue #25. Open.
 - [pyOMA2 #63](https://github.com/dagghe/pyOMA2/pull/63): a fix for multi-setup SSI with a model-order step above 1, where the stabilisation chart showed each model at the wrong order; 2 new tests. Bug report: [#62](https://github.com/dagghe/pyOMA2/issues/62). Open.
 - [OpenEnv #1808](https://github.com/openenv/OpenEnv/pull/1808): a structural review environment (review structural calculations against an answer key). Open.
-- [Liquid AI cookbook #161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models. Open.
-- [IfcOpenShell analysis-models #7](https://github.com/IfcOpenShell/analysis-models/issues/7) and [#8](https://github.com/IfcOpenShell/analysis-models/pull/8): closed-form reference values (reactions, end and midspan moments, midspan deflection) for the beam_01 analysis model, a fixed-end concrete beam with a midspan point load and self-weight, checked against the existing cantilever_01 results. The maintainer got the same values and asked for them in the README; pull request #8 adds them to beam_01's section. Issue 12 December 2026; pull request open, 13 December 2026.
+- [Liquid AI cookbook #161](https://github.com/Liquid4All/cookbook/pull/161): an evaluation example, structural review tasks on LFM models. Merged on 14 December 2026; listed in the cookbook's community projects as Structural Review on LFMs.
+- [IfcOpenShell analysis-models #7](https://github.com/IfcOpenShell/analysis-models/issues/7) and [#8](https://github.com/IfcOpenShell/analysis-models/pull/8): closed-form reference values (reactions, end and midspan moments, midspan deflection) for the beam_01 analysis model, a fixed-end concrete beam with a midspan point load and self-weight, checked against the existing cantilever_01 results. The maintainer got the same values and asked for them in the README; pull request #8 adds them to beam_01's section. Issue 12 December 2026; pull request merged on 13 December 2026, which closed the issue.
 - [IfcOpenShell #10191](https://github.com/IfcOpenShell/IfcOpenShell/issues/10191): a comment from the analysis side on how structural analysis models should share placements and vertices, so that a joint moves with every member attached to it. Open discussion, November 2026.
 - [IfcOpenShell analysis-models #6, review comment](https://github.com/IfcOpenShell/analysis-models/pull/6#issuecomment-7654047173): in building_02_connected, 130 secondary-beam ends that were hinged in building_02 (the ETABS export) are made rigid, while 55 ends of the same detail keep the hinge; I suggested keeping the release so the model stays comparable with ETABS. The maintainer replied that the rigid beam-slab and slab-wall joints carry the end moment, so the release does not change the results; in a [second comment](https://github.com/IfcOpenShell/analysis-models/pull/6#issuecomment-7672584860) I agreed to make the remaining hinged beam-to-girder ends rigid too. Pull request open, 12 and 13 December 2026.
 - [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md): expert-eval-harness is listed under Evaluation Frameworks, from my [submission](https://github.com/slavakurilyak/awesome-ai-agents/issues/1112). Listed on 9 December 2026.
