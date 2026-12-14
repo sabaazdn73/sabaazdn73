@@ -65,7 +65,7 @@ Status as of 14 December 2026: four pull requests merged, five open, expert-eval
 - [Where the Human Belongs](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/where-the-human-belongs.md): which steps a person must check, such as the adopted code edition, and where AI assists.
 - [Small models on review questions](https://github.com/sabaazdn73/expert-eval-harness/tree/main/examples/lfm-structural-review): a notebook that grades Liquid AI's small LFM models on 24 review questions.
 - [Task pipeline dashboard](https://www.tnega.app/eval/): the stages and human gates for building a task (read-only, without prompts, keys or traps).
-- [RC Code Town](https://www.tnega.app/town/): six US concrete structures in 3D, with the governing provisions and where AI tends to go wrong.
+- [Code Town](https://www.tnega.app/town/): five US concrete structures and railway bridge KW51 in 3D, with the governing provisions and where AI tends to go wrong.
 - [Review notebook](https://www.tnega.app/notebook/): structural engineering fundamentals, each section with a worked example and a trap to test on AI models. Bridge module B1 (https://www.tnega.app/notebook/bridge-types/) reads railway bridge KW51 in Leuven from its open drawings, model and monitoring data (KU Leuven, CC BY-NC-SA 4.0); module B11 (https://www.tnega.app/notebook/inspection-monitoring/) covers inspection rules, load rating and the monitoring data before and after the 2019 retrofit.
 - Code library as an MCP server: private, because the standards are licensed. Search across ACI 318, ASCE 7 and FEMA and NIST guides, edition status, and an IBC adoption table.
 - Tnega: the AI reviewer for structural drawings I am building, on [tnega.app](https://www.tnega.app).

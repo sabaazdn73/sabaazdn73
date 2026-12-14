@@ -85,9 +85,9 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 - AI serves as an assistant in my method; the engineer owns the facts that change, such as the code edition a jurisdiction has adopted. My article [“Where the Human Belongs”](https://medium.com/@sabaazadegan/where-the-human-belongs-ab775c2fa3f7) sets out which steps the engineer must check; the pipeline page shows each hackathon task’s nine stages and results.
 
-**RC Code Town** *· 2026 · [tnega.app/town](https://www.tnega.app/town/) · three.js*
+**Code Town** *· 2026 · [tnega.app/town](https://www.tnega.app/town/) · three.js*
 
-- Reviewers need to see where in a building an AI model tends to go wrong. RC Code Town shows six types of US concrete structures in 3D at true scale, with geometry from FEMA, FHWA and code sources; clicking a part shows the governing provisions and the errors AI models tend to make there (84 failure cards, 25 review scenarios).
+- Reviewers need to see where in a building an AI model tends to go wrong. Code Town shows six structures in 3D at true scale: five US concrete structures, with geometry from FEMA, FHWA and code sources, and railway bridge KW51, built from KU Leuven's finite element model; clicking a part shows the governing provisions and the errors AI models tend to make there (84 failure cards, 25 review scenarios).
 
 **Review notebook** *· 2026 · [tnega.app/notebook](https://www.tnega.app/notebook/) · Python*
 
