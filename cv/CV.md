@@ -96,7 +96,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 ## Papers
 
-**Can an AI-drafted review be signed? Language-model errors in reinforced concrete design review and a check library for engineers** *· Sole author · abstract accepted, ISEC-2027 (Pomona, California) · accepted Dec 2026, full paper in preparation*
+**Can an AI-drafted review be signed? Language-model errors in reinforced concrete design review and a check library for engineers** *· Sole author · abstract accepted, ISEC-2027 (Pomona, California) · Dec 2026*
 
 Model errors on six review tasks classified by what they would mean in a signed review (life safety, durability or cost), with a checklist for the engineer of record and Code Town as an open check library. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.
 
