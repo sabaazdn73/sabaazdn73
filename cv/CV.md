@@ -96,17 +96,17 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 ## Papers
 
-**Right arithmetic, wrong rule: four case studies of what AI evaluations miss in safety-critical structural engineering review** *· Sole author · short paper under review, TAIS 2027 (Technical AI Safety Conference) · submitted Dec 2026*
+**Can an AI-drafted review be signed? Language-model errors in reinforced concrete design review and a check library for engineers** *· Sole author · abstract accepted, ISEC-2027 (Pomona, California) · accepted Dec 2026, full paper in preparation*
 
-The same kind of review work in four evaluation settings: expert tasks for an AI-training platform, held-out review tasks on four commercial models, a six-agent review team that raised the correct doubt and then argued it away, and a commercial engineering app builder whose app understated a bending moment by a factor of 1,000 while its own validation step reported it as working. The models did the computation well and failed at choosing the governing rule and code edition, and at checking whether a value is true.
-
-**Can an AI-drafted review be signed? Language model errors in concrete design review** *· Sole author · abstract under review, ISEC-2027 (Pomona, California) · submitted Nov 2026*
-
-Model errors on six review tasks classified by what they would mean in a signed review (life safety, durability or cost), with a checklist for the engineer of record. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.
+Model errors on six review tasks classified by what they would mean in a signed review (life safety, durability or cost), with a checklist for the engineer of record and Code Town as an open check library. Even with the standards available, 15 of 25 answered trials on tasks with life-safety items missed at least one of them.
 
 **Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap** *· Sole author · abstract under review, EG-ICE 2027 (Lund, Sweden) · submitted Nov 2026*
 
 The same tasks, seen from the evaluation method: the failures came from the governing rule or code edition, not from arithmetic.
+
+**Right arithmetic, wrong rule: four case studies of what AI evaluations miss in safety-critical structural engineering review** *· Sole author · short paper under review, TAIS 2027 (Technical AI Safety Conference) · submitted Dec 2026*
+
+The same kind of review work in four evaluation settings: expert tasks for an AI-training platform, held-out review tasks on four commercial models, a six-agent review team that raised the correct doubt and then argued it away, and a commercial engineering app builder whose app understated a bending moment by a factor of 1,000 while its own validation step reported it as working. The models did the computation well and failed at choosing the governing rule and code edition, and at checking whether a value is true.
 
 **Financial Damage Detection Index (FDDI): A DCC-GARCH Framework for Financial Fragility Detection** *· Sole author · accepted, IFABS 2026 London Conference, Research Paper track · [on GitHub](https://github.com/sabaazdn73/financial-damage-detection-index)*
 

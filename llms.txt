@@ -74,7 +74,7 @@ Status as of 14 December 2026: four pull requests merged, five open, expert-eval
 ## Papers
 
 - Right arithmetic, wrong rule: four case studies of what AI evaluations miss in safety-critical structural engineering review. Sole author. Short paper under review at TAIS 2027 (Technical AI Safety Conference), submitted December 2026.
-- Can an AI-drafted review be signed? Language model errors in concrete design review. Sole author. Abstract under review at ISEC-2027 (Pomona, California), submitted November 2026.
+- Can an AI-drafted review be signed? Language-model errors in reinforced concrete design review and a check library for engineers. Sole author. Abstract accepted at ISEC-2027 (Pomona, California) in December 2026; the full paper is in preparation. Acceptance letter: https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/papers/ISEC_2027_Abstract_Acceptance_Letter_STR-06.pdf
 - Where language models fail in structural engineering review: expert-designed tasks and the code-edition trap. Sole author. Abstract under review at EG-ICE 2027 (Lund, Sweden), submitted November 2026.
 - [Financial Damage Detection Index (FDDI): A DCC-GARCH Framework for Financial Fragility Detection](https://github.com/sabaazdn73/financial-damage-detection-index). Sole author. Accepted at the IFABS 2026 London Conference (International Finance and Banking Society), Research Paper track. Its idea comes from damage detection in civil engineering structures, translated into the language of finance as an index of a firm's financial fragility. A plain-text summary is in [its llms.txt](https://github.com/sabaazdn73/financial-damage-detection-index/blob/main/llms.txt).
 
