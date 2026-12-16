@@ -2,9 +2,14 @@
 
 Independent researcher and developer in Lisbon. I test how AI models review structural engineering work, and measure where they go wrong.
 
-<a href="https://www.tnega.app/town/"><img src="assets/code-town.webp" alt="Code Town turning slowly: an office building, a residential tower, a mixed-use podium building, a parking structure, railway bridge KW51 and a concrete girder road bridge over a canal, at true scale" width="100%"></a>
+<a href="https://www.tnega.app/town/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/code-town-dark.webp">
+    <img src="assets/code-town-light.webp" alt="Code Town as tnega.app draws it, seven structures at true scale with their name tags: a commercial and office building, a residential tower, a public parking structure, foundations and retaining walls, railway bridge KW51, a mixed-use podium building and a concrete girder road bridge. The colors change from member type to AI error risk and back." width="100%">
+  </picture>
+</a>
 
-<sub>Code Town: my 3D town of structures taken from FEMA, FHWA and KU Leuven sources, with the governing provisions and where AI tends to go wrong. <a href="https://www.tnega.app/town/">Open it in 3D</a>.</sub>
+<sub>Code Town: my 3D town of structures taken from FEMA, FHWA and KU Leuven sources, with the governing provisions and where AI tends to go wrong. The colors change from member type to AI error risk, as on the site. <a href="https://www.tnega.app/town/">Open it in 3D</a>.</sub>
 
 ### ⚡ Engineering
 
@@ -59,6 +64,14 @@ Independent researcher and developer in Lisbon. I test how AI models review stru
 
 - **TAIS 2027**: Right arithmetic, wrong rule (under review)
 - **ISEC-2027**: Can an AI-drafted review be signed? ([abstract accepted](https://github.com/sabaazdn73/expert-eval-harness/blob/main/docs/papers/ISEC_2027_Abstract_Acceptance_Letter_STR-06.pdf))
+  <details><summary>Read the abstract</summary>
+
+  **Can an AI-drafted review be signed? Language-model errors in reinforced concrete design review and a check library for engineers**<br>
+  Saba Azadegan. ISEC-2027, Structures track, reinforced concrete structures (Ref. STR-06)
+
+  Engineers of record are starting to receive reviews of submittals, RFIs and delegated designs drafted with AI. This paper looks at that work from the reviewing engineer's side: which errors such drafts make, what each would mean for the structure, and what the engineer has to check before signing. We use six review tasks written by a structural engineer on fictional reinforced concrete projects designed to the 2024 IBC as adopted by Utah, ASCE 7-22 and ACI 318-19. Four current language models answered each task in the same environment, 42 trials in all, scored against the engineer's written key. The arithmetic was almost always right, yet no trial produced a review an engineer could sign: the models applied an older code edition, checked a neighbouring clause instead of the governing one, or accepted items the draft never questioned. With the cited standards available for look-up, 13 of 42 trials passed. We classify the errors by their consequence for the structure, from cost to life safety, and propose a short checklist for the engineer of record. As a second contribution, we present an open check library for reinforced concrete review: an interactive 3D model of six structure types at true scale, in which each member group links to its governing provisions, the checks that matter and the failures a general AI model is likely to make, with 84 failure cards and 25 review scenarios built from public codes and federal design examples.
+
+  </details>
 - **EG-ICE 2027**: Where language models fail in structural engineering review (abstract under review)
 
 ### 🎓 Education
