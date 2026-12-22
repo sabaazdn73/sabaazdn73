@@ -82,6 +82,7 @@ Status as of 16 December 2026: five pull requests merged, four open, expert-eval
 
 - [Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability): FORM in Python, checked against importance sampling and Monte Carlo.
 - [Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course): 32 exercises on one concrete building, with an IFC checker.
+- [Open road safety data for Belgium, the Netherlands and Germany](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de): open records of bridges, road works, injury crashes, traffic counts, limit signs, detours and pavement surface from 30 public sources, joined per bridge and per road and coded by region. With a [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) and a script that takes out the data of one region, bridge or road. Each source keeps its own licence. I maintain it. Version 1.1.0, December 2026.
 
 ## Other project
 
