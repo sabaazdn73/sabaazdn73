@@ -4,7 +4,7 @@ Independent researcher and developer · AI evaluation for structural engineering
 
 Lisbon, Portugal · <sabaazad93@gmail.com>
 
-[linkedin.com/in/saba-azadegan-2974b622a](https://www.linkedin.com/in/saba-azadegan-2974b622a/) · [github.com/sabaazdn73](https://github.com/sabaazdn73) · [tnega.app](https://www.tnega.app/) · [medium.com/@sabaazadegan](https://medium.com/@sabaazadegan) · [youtube.com/@sabaazadegan](https://www.youtube.com/@sabaazadegan)
+[linkedin.com/in/saba-azadegan-2974b622a](https://www.linkedin.com/in/saba-azadegan-2974b622a/) · [github.com/sabaazdn73](https://github.com/sabaazdn73) · [tnega.app](https://www.tnega.app/) · [medium.com/@sabaazadegan](https://medium.com/@sabaazadegan) · [youtube.com/@sabaazadegan](https://www.youtube.com/@sabaazadegan) · [orcid.org/0009-0004-9006-4469](https://orcid.org/0009-0004-9006-4469) · [researchgate.net/profile/Saba-Azadegan](https://www.researchgate.net/profile/Saba-Azadegan)
 
 **Visual CV: [claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt](https://claude.ai/artifact/JLwnJnxrruLnH2ggXPExnt)**
 
@@ -93,6 +93,10 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 - An evaluator has to know structural fundamentals to judge a model’s reasoning. Each section gives the idea, a worked example, a practice problem and a trap to test on AI models, with every number computed in a script; five modules: 99 sections, 99 figures, 40 harness tasks.
 - Bridge module B11 reads 15 months of monitoring data from railway bridge KW51 (KU Leuven): I took the temperature effect out of the hourly natural frequencies, and daily Hotelling T² and MEWMA control charts flagged the first day of the 2019 retrofit ([page](https://www.tnega.app/notebook/inspection-monitoring/)).
+
+**Open road safety data for Belgium, the Netherlands and Germany** *· 2026 · [doi.org/10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485) · [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) · Python*
+
+- Road safety studies in these countries start from open sources that differ in format, terms and quality. I put open records of bridges, road works, crashes, traffic counts and road links from 33 sources into tables with the same fields in each country, joined per bridge, per road and per region, and published them with a map, the terms of every source and 131 checks of the files.
 
 ## Papers
 

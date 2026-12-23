@@ -58,6 +58,7 @@ Independent researcher and developer in Lisbon. I test how AI models review stru
 - **[tnega.app](https://www.tnega.app)**: Code Town, a [review notebook](https://www.tnega.app/notebook/) and the AI reviewer for structural drawings I am building
 - **[open-structural-bim-course](https://github.com/sabaazdn73/open-structural-bim-course)**: 32 BIM exercises on one concrete building, with an IFC checker
 - **[reclaimed-steel-reliability](https://github.com/sabaazdn73/reclaimed-steel-reliability)**: FORM in Python for steel members made from reclaimed steel
+- **[open-road-safety-data-be-nl-de](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de)**: open records of bridges, road works, crashes, traffic counts and road links for Belgium, the Netherlands and Germany from 33 sources, in tables with the same fields in each country ([map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/), [DOI 10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485))
 - **[Cross-Border (F2F)](https://f2f-uzh.vercel.app/)**: fiat-to-fiat transfers settled on Hedera, partner prize at ETHGlobal Lisbon 2026
 
 ### 📄 Papers
@@ -82,4 +83,4 @@ BSc in Civil Engineering, Azad University (2016)
 
 ### 🌎 Find me
 
-[tnega.app](https://www.tnega.app) | [LinkedIn](https://www.linkedin.com/in/saba-azadegan-2974b622a) | [X](https://x.com/SabaAzadegan) | [Medium](https://medium.com/@sabaazadegan) | [YouTube](https://www.youtube.com/@sabaazadegan) | [CV](https://github.com/sabaazdn73/sabaazdn73/tree/main/cv) | [llms.txt](https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt)
+[tnega.app](https://www.tnega.app) | [LinkedIn](https://www.linkedin.com/in/saba-azadegan-2974b622a) | [X](https://x.com/SabaAzadegan) | [Medium](https://medium.com/@sabaazadegan) | [YouTube](https://www.youtube.com/@sabaazadegan) | [ORCID](https://orcid.org/0009-0004-9006-4469) | [ResearchGate](https://www.researchgate.net/profile/Saba-Azadegan) | [Zenodo](https://doi.org/10.5281/zenodo.25568485) | [CV](https://github.com/sabaazdn73/sabaazdn73/tree/main/cv) | [llms.txt](https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt)
