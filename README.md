@@ -83,4 +83,4 @@ BSc in Civil Engineering, Azad University (2016)
 
 ### 🌎 Find me
 
-[tnega.app](https://www.tnega.app) | [LinkedIn](https://www.linkedin.com/in/saba-azadegan-2974b622a) | [X](https://x.com/SabaAzadegan) | [Medium](https://medium.com/@sabaazadegan) | [YouTube](https://www.youtube.com/@sabaazadegan) | [ORCID](https://orcid.org/0009-0004-9006-4469) | [ResearchGate](https://www.researchgate.net/profile/Saba-Azadegan) | [Zenodo](https://doi.org/10.5281/zenodo.25568485) | [CV](https://github.com/sabaazdn73/sabaazdn73/tree/main/cv) | [llms.txt](https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt)
+[tnega.app](https://www.tnega.app) | [LinkedIn](https://www.linkedin.com/in/saba-azadegan-2974b622a) | [X](https://x.com/SabaAzadegan) | [Medium](https://medium.com/@sabaazadegan) | [YouTube](https://www.youtube.com/@sabaazadegan) | [ORCID](https://orcid.org/0009-0004-9006-4469) | [ResearchGate](https://www.researchgate.net/profile/Saba-Azadegan) | [CV](https://github.com/sabaazdn73/sabaazdn73/tree/main/cv) | [llms.txt](https://github.com/sabaazdn73/sabaazdn73/blob/main/llms.txt)
