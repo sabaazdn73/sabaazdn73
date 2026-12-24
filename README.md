@@ -46,11 +46,13 @@ Independent researcher and developer in Lisbon. I test how AI models review stru
 ### 🔧 Open source
 
 - **[fib StructuralCodes](https://github.com/fib-international/structuralcodes)**: usage example [#396](https://github.com/fib-international/structuralcodes/pull/396) merged, now working on [#336](https://github.com/fib-international/structuralcodes/issues/336)
-- **[pyOMA2](https://github.com/dagghe/pyOMA2)**: fix [#63](https://github.com/dagghe/pyOMA2/pull/63) merged, [#60](https://github.com/dagghe/pyOMA2/pull/60) and [#61](https://github.com/dagghe/pyOMA2/pull/61) open
+- **[pyOMA2](https://github.com/dagghe/pyOMA2)**: fixes [#60](https://github.com/dagghe/pyOMA2/pull/60) and [#63](https://github.com/dagghe/pyOMA2/pull/63) and documentation [#61](https://github.com/dagghe/pyOMA2/pull/61) merged
+- **[Eclipse SUMO](https://github.com/eclipse-sumo/sumo)** (traffic simulation): fix for road closures that apply to some vehicle classes, [#20913](https://github.com/eclipse-sumo/sumo/pull/20913) merged
 - **[IfcOpenShell](https://github.com/IfcOpenShell/analysis-models)**: reference values for an analysis model, [#8](https://github.com/IfcOpenShell/analysis-models/pull/8) merged
 - **[Liquid AI cookbook](https://github.com/Liquid4All/cookbook)**: evaluation example [#161](https://github.com/Liquid4All/cookbook/pull/161) merged
 - **[OpenEnv](https://github.com/openenv/OpenEnv)**: structural review environment [#1808](https://github.com/openenv/OpenEnv/pull/1808) open
-- **Listed in** [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md) and [awesome-ai-eval](https://github.com/Vvkmnn/awesome-ai-eval)
+- **Also open**: point and partial loads on Timoshenko beams in [OpenSees #1893](https://github.com/OpenSees/OpenSees/pull/1893), result panels in [PyCBA #196](https://github.com/ccaprani/pycba/pull/196), a clearer parameter name in [PyBTLS #157](https://github.com/ccaprani/btls/pull/157)
+- **Listed in** [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/evaluation-frameworks.md) and [awesome-ai-eval](https://github.com/Vvkmnn/awesome-ai-eval) (expert-eval-harness), [awesome-civil-engineering](https://github.com/QuantumNovice/awesome-civil-engineering) (BIM course)
 
 ### 📁 Projects
 
@@ -58,7 +60,7 @@ Independent researcher and developer in Lisbon. I test how AI models review stru
 - **[tnega.app](https://www.tnega.app)**: Code Town, a [review notebook](https://www.tnega.app/notebook/) and the AI reviewer for structural drawings I am building
 - **[open-structural-bim-course](https://github.com/sabaazdn73/open-structural-bim-course)**: 32 BIM exercises on one concrete building, with an IFC checker
 - **[reclaimed-steel-reliability](https://github.com/sabaazdn73/reclaimed-steel-reliability)**: FORM in Python for steel members made from reclaimed steel
-- **[open-road-safety-data-be-nl-de](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de)**: open records of bridges, road works, crashes, traffic counts and road links for Belgium, the Netherlands and Germany from 33 sources, in tables with the same fields in each country ([map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/), [DOI 10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485))
+- **[open-road-safety-data-be-nl-de](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de)**: open records of bridges, road works, crashes, traffic counts and road links for Belgium, the Netherlands and Germany from 33 sources, in tables with the same fields in each country ([map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/), [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/main/mcp) for looking it up with an assistant, [DOI 10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485))
 - **[Cross-Border (F2F)](https://f2f-uzh.vercel.app/)**: fiat-to-fiat transfers settled on Hedera, partner prize at ETHGlobal Lisbon 2026
 
 ### 📄 Papers
@@ -74,6 +76,7 @@ Independent researcher and developer in Lisbon. I test how AI models review stru
 
   </details>
 - **EG-ICE 2027**: Where language models fail in structural engineering review (abstract under review)
+- **IFABS 2026**: Financial Damage Detection Index, structural damage detection carried over to company finance (accepted at the IFABS 2026 London Conference, [full paper](https://github.com/sabaazdn73/financial-damage-detection-index/tree/main/paper))
 
 ### 🎓 Education
 

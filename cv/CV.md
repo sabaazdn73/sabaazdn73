@@ -49,10 +49,11 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 - I write expert review tasks from realistic reinforced concrete project documents and test Claude and Gemini models on them with my own open-source harness (see Projects), because AI models are being tried for structural review without a clear measure of how often they get code checks right.
 - Open-source contributions on GitHub:
-    - **fib structuralcodes** (Python library for the Eurocodes and the fib Model Code): a usage example for the limit axial load at a given eccentricity (merged); review comments on the pull requests that add ACI 318-19 and ACI 318-25.
-    - **pyOMA2** (operational modal analysis in Python): a bug report, two fixes with tests and documentation (pull requests open).
+    - **fib structuralcodes** (Eurocodes and fib Model Code in Python): a usage example (merged); review comments on the ACI 318 pull requests.
+    - **pyOMA2** (operational modal analysis): two fixes with tests, and documentation (merged).
     - **IfcOpenShell** (BIM and IFC library): closed-form reference values for a structural analysis model (merged), and review comments.
-    - **Liquid AI cookbook:** an evaluation example on small models (merged); **OpenEnv:** a structural review environment that scores calculations against an answer key (pull request open).
+    - **Eclipse SUMO** (traffic simulation): a fix for road closures by vehicle class (merged); **OpenSees**, **PyCBA**, **PyBTLS**: pull requests open.
+    - **Liquid AI cookbook:** an evaluation example (merged); **OpenEnv:** a structural review environment (pull request open).
 
 
 ### AI Trainer, Civil and Structural Engineering
@@ -87,7 +88,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Code Town** *· 2026 · [tnega.app/town](https://www.tnega.app/town/) · three.js*
 
-- Reviewers need to see where in a building an AI model tends to go wrong. Code Town shows six structures in 3D at true scale: five US concrete structures, with geometry from FEMA, FHWA and code sources, and railway bridge KW51, built from KU Leuven's finite element model; clicking a part shows the governing provisions and the errors AI models tend to make there (84 failure cards, 25 review scenarios).
+- Reviewers need to see where in a building an AI model tends to go wrong. Code Town shows seven structures in 3D at true scale: five US concrete structures, with geometry from FEMA, FHWA and code sources, railway bridge KW51 from KU Leuven's model, and a concrete girder road bridge; clicking a part shows the governing provisions and the errors AI models tend to make there (84 failure cards, 25 review scenarios).
 
 **Review notebook** *· 2026 · [tnega.app/notebook](https://www.tnega.app/notebook/) · Python*
 
@@ -96,7 +97,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Open road safety data for Belgium, the Netherlands and Germany** *· 2026 · [doi.org/10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485) · [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) · Python*
 
-- Road safety studies in these countries start from open sources that differ in format, terms and quality. I put open records of bridges, road works, crashes, traffic counts and road links from 33 sources into tables with the same fields in each country, joined per bridge, per road and per region, and published them with a map, the terms of every source and 131 checks of the files.
+- Road safety studies in these countries start from open sources that differ in format, terms and quality. I put open records of bridges, road works, crashes, traffic counts and road links from 33 sources into tables with the same fields in each country, joined per bridge, per road and per region, and published them with a map, an MCP server for AI assistants, the terms of every source and 131 checks of the files.
 
 ## Papers
 
