@@ -28,7 +28,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - November 2026: Structural Review Eval, six review tasks entered in the micro1 Eval Hackathon.
 - November and December 2026: three sole-author papers submitted; the ISEC-2027 abstract was accepted in December 2026, the other two are under review.
 - December 2026: a usage example merged into fib structuralcodes; an evaluation example merged into the Liquid AI cookbook; closed-form reference values merged into IfcOpenShell's analysis models; two fixes and documentation merged into pyOMA2; a fix for road closures merged into Eclipse SUMO; pull requests to OpenSees, PyCBA, PyBTLS and OpenEnv; expert-eval-harness listed in awesome-ai-agents and awesome-ai-eval, and the Open Structural BIM Course in awesome-civil-engineering.
-- December 2026: version 1.3.0 of the open road safety data for Belgium, the Netherlands and Germany, archived at Zenodo.
+- December 2026: version 1.4.0 of the open road safety data for Belgium, the Netherlands and Germany, archived at Zenodo and listed as a plugin in the plugin directory of Claude.
 
 ## Results
 
@@ -88,7 +88,7 @@ Status as of 24 December 2026: nine pull requests merged and four open in other 
 
 - [Structural reliability of reclaimed steel](https://github.com/sabaazdn73/reclaimed-steel-reliability): FORM in Python, checked against importance sampling and Monte Carlo.
 - [Open Structural BIM Course](https://github.com/sabaazdn73/open-structural-bim-course): 32 exercises on one concrete building, with an IFC checker.
-- [Open road safety data for Belgium, the Netherlands and Germany](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de): open records of bridges, road works, injury crashes, traffic counts, limit signs, detours and pavement surface from 33 public sources, joined per bridge and per road and coded by region. With a [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) a script that takes out the data of one region, bridge or road, and a read-only [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md) with which an assistant looks up bridges, works, crashes and counts. Each source keeps its own licence. I maintain it. Version 1.3.0, December 2026. Archive of all versions: https://doi.org/10.5281/zenodo.25568485
+- [Open road safety data for Belgium, the Netherlands and Germany](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de): open records of bridges, road works, injury crashes, traffic counts, speed limits, road width, limit signs, detours, heavy transport routes, cycle paths and pavement surface from 58 public sources, joined per bridge and per road and coded by region. With a [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) a script that takes out the data of one region, bridge or road, and a read-only [MCP server](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/blob/main/mcp/README.md) with which an assistant looks up bridges, works, crashes and counts. The [plugin](https://github.com/sabaazdn73/open-road-safety-data-be-nl-de/tree/claude-plugin) Open Road Safety Data: BE, NL, DE is listed in the plugin directory of Claude. Each source keeps its own licence. I maintain it. Version 1.4.0, December 2026. Archive of all versions: https://doi.org/10.5281/zenodo.25568485
 
 ## Other project
 
