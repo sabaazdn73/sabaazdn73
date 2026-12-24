@@ -28,7 +28,7 @@ I trained and worked as a structural engineer: a BSc in civil engineering, site 
 - November 2026: Structural Review Eval, six review tasks entered in the micro1 Eval Hackathon.
 - November and December 2026: three sole-author papers submitted; the ISEC-2027 abstract was accepted in December 2026, the other two are under review.
 - December 2026: a usage example merged into fib structuralcodes; an evaluation example merged into the Liquid AI cookbook; closed-form reference values merged into IfcOpenShell's analysis models; two fixes and documentation merged into pyOMA2; a fix for road closures merged into Eclipse SUMO; pull requests to OpenSees, PyCBA, PyBTLS and OpenEnv; expert-eval-harness listed in awesome-ai-agents and awesome-ai-eval, and the Open Structural BIM Course in awesome-civil-engineering.
-- December 2026: version 1.4.0 of the open road safety data for Belgium, the Netherlands and Germany, archived at Zenodo and listed as a plugin in the plugin directory of Claude.
+- December 2026: version 1.5.0 of the open road safety data for Belgium, the Netherlands and Germany, archived at Zenodo and listed as a plugin in the plugin directory of Claude.
 
 ## Results
 
