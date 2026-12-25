@@ -97,7 +97,7 @@ Lisbon, Portugal · <sabaazad93@gmail.com>
 
 **Open road safety data for Belgium, the Netherlands and Germany** *· 2026 · [doi.org/10.5281/zenodo.25568485](https://doi.org/10.5281/zenodo.25568485) · [map](https://sabaazdn73.github.io/open-road-safety-data-be-nl-de/) · Python*
 
-- Road safety studies in these countries start from open sources that differ in format, terms and quality. I put open records of bridges, road works, crashes, traffic counts, speed limits and road links from 58 sources into tables with the same fields in each country, joined per bridge, per road and per region, and published them with a map, an MCP server and a plugin for AI assistants (listed in the plugin directory of Claude), the terms of every source and 213 checks of the files.
+- Road safety studies in these countries start from open sources that differ in format, terms and quality. I put open records of bridges, road works, crashes, traffic counts, speed limits and road links from 62 sources into tables with the same fields in each country, joined per bridge, per road and per region, and published them with a map, an MCP server and a plugin for AI assistants (listed in the plugin directory of Claude), the terms of every source and 233 checks of the files.
 
 ## Papers
 
